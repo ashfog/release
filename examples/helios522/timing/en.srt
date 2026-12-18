@@ -1,0 +1,1137 @@
+﻿1
+00:00:01,654 --> 00:00:04,005
+August 14, 2005.
+
+2
+00:00:04,050 --> 00:00:06,575
+11:24 in the morning.
+
+3
+00:00:06,620 --> 00:00:09,826
+High above the Aegean, a Boeing 737
+
+4
+00:00:09,871 --> 00:00:12,582
+is on its sixth circuit of a holding pattern.
+
+5
+00:00:12,742 --> 00:00:16,289
+Two Greek Air Force fighters have
+caught up with the airliner.
+
+6
+00:00:16,334 --> 00:00:20,627
+One pilot moves in close enough to
+see through the cockpit windows.
+
+7
+00:00:20,787 --> 00:00:24,093
+In the right seat, someone is
+slumped over the controls.
+
+8
+00:00:24,138 --> 00:00:26,751
+Beside him, the captain’s seat is empty.
+
+9
+00:00:27,014 --> 00:00:30,164
+Farther back, oxygen masks
+hang from the ceiling.
+
+10
+00:00:30,209 --> 00:00:34,898
+Through the small cabin windows he can
+make out a few passengers wearing masks.
+
+11
+00:00:34,943 --> 00:00:36,252
+None of them move.
+
+12
+00:00:36,586 --> 00:00:39,144
+The jet banks, levels out, then banks again.
+
+13
+00:00:39,189 --> 00:00:40,978
+Controllers are still calling.
+
+14
+00:00:41,023 --> 00:00:42,411
+No one answers.
+
+15
+00:00:42,571 --> 00:00:45,938
+Then, on the tenth circuit,
+a man steps into the cockpit.
+
+16
+00:00:45,983 --> 00:00:49,306
+He’s wearing a pale blue
+shirt and a dark vest.
+
+17
+00:00:49,351 --> 00:00:51,606
+He sits down in the captain’s seat.
+
+18
+00:00:52,026 --> 00:00:52,796
+Who was he?
+
+19
+00:00:52,841 --> 00:00:55,224
+And what had happened aboard Helios Airways
+
+20
+00:00:55,269 --> 00:00:58,430
+Flight 522 before
+he walked through that door?
+
+21
+00:01:01,504 --> 00:01:06,882
+Seven hours earlier, at four twenty-five in
+the morning, the same aircraft had landed at
+
+22
+00:01:06,927 --> 00:01:10,312
+Larnaca, in Cyprus,
+after a flight from London.
+
+23
+00:01:10,513 --> 00:01:13,787
+The cabin crew had put two
+observations in the log.
+
+24
+00:01:13,832 --> 00:01:17,779
+Ice had formed around the seal of
+the rear service door on the right.
+
+25
+00:01:17,824 --> 00:01:20,500
+They’d also heard loud bangs in flight.
+
+26
+00:01:20,702 --> 00:01:25,183
+By the time the entry reached the
+maintenance team, it had become a job to do.
+
+27
+00:01:25,228 --> 00:01:27,549
+Give that door a thorough inspection.
+
+28
+00:01:27,751 --> 00:01:33,052
+The engineers inspected the door, operated it,
+and ran a pressure test on the ground.
+
+29
+00:01:33,097 --> 00:01:37,300
+To look for air leaking out,
+they first had to build up pressure inside.
+
+30
+00:01:37,501 --> 00:01:40,351
+That took one particular
+action in the cockpit.
+
+31
+00:01:40,396 --> 00:01:42,962
+An engineer reached up to the overhead panel
+
+32
+00:01:43,007 --> 00:01:45,903
+and turned a selector
+from automatic to manual.
+
+33
+00:01:46,162 --> 00:01:50,980
+After the test, cabin pressure was brought
+back down to match the air outside.
+
+34
+00:01:51,025 --> 00:01:55,162
+The team had found no leak,
+and the aircraft was released for service.
+
+35
+00:01:55,423 --> 00:01:59,826
+Investigators would later find that
+the selector had been left in manual.
+
+36
+00:01:59,871 --> 00:02:04,323
+The full significance of that setting
+would only become apparent in the air.
+
+37
+00:02:05,613 --> 00:02:07,206
+Think about a window seat.
+
+38
+00:02:07,251 --> 00:02:10,715
+You’re as high up as the
+cloud just outside the glass.
+
+39
+00:02:10,760 --> 00:02:13,621
+So how can you sit there
+and breathe so comfortably?
+
+40
+00:02:13,822 --> 00:02:16,347
+Air is constantly moving through the cabin.
+
+41
+00:02:16,392 --> 00:02:20,704
+Compressed air from the engines is
+cooled and conditioned on its way in.
+
+42
+00:02:20,749 --> 00:02:24,181
+Some air leaves through an
+outflow valve near the tail.
+
+43
+00:02:24,441 --> 00:02:26,577
+Picture a sink with the tap running.
+
+44
+00:02:26,622 --> 00:02:32,103
+The water level depends on how fast the water
+comes in, and how much escapes down the drain.
+
+45
+00:02:32,304 --> 00:02:35,196
+The pressure controller works
+on a similar principle.
+
+46
+00:02:35,241 --> 00:02:37,625
+In automatic mode it keeps adjusting the
+
+47
+00:02:37,670 --> 00:02:41,992
+opening of that valve,
+regulating how much air stays inside.
+
+48
+00:02:42,249 --> 00:02:45,117
+Pilots have a useful way
+of talking about pressure.
+
+49
+00:02:45,162 --> 00:02:47,301
+They call it cabin altitude.
+
+50
+00:02:47,346 --> 00:02:52,558
+At what elevation outdoors would you feel the
+same pressure you feel inside the airplane?
+
+51
+00:02:52,760 --> 00:02:56,255
+The plane might be cruising
+at thirty-four thousand feet.
+
+52
+00:02:56,300 --> 00:02:58,558
+Inside, you might be breathing air at a
+
+53
+00:02:58,603 --> 00:03:02,238
+pressure equivalent to just eight
+thousand feet above sea level.
+
+54
+00:03:02,439 --> 00:03:06,993
+On Flight 522,
+the outflow valve stayed partly open.
+
+55
+00:03:07,038 --> 00:03:12,159
+The investigation also found that more air
+than usual was leaking through the airframe.
+
+56
+00:03:12,363 --> 00:03:17,115
+As the aircraft climbed into thinner air,
+the pressure inside fell with it.
+
+57
+00:03:17,160 --> 00:03:20,684
+On the instruments,
+both altitudes were climbing together.
+
+58
+00:03:21,988 --> 00:03:26,071
+That morning, a hundred and fifteen
+passengers boarded the airplane.
+
+59
+00:03:26,116 --> 00:03:30,590
+With six crew members, that put a
+hundred and twenty-one people on board.
+
+60
+00:03:30,750 --> 00:03:35,455
+They were due to fly from Larnaca
+to Athens, and then on to Prague.
+
+61
+00:03:35,500 --> 00:03:39,412
+All the times we’ll follow are local
+to Cyprus and Greece that day.
+
+62
+00:03:39,614 --> 00:03:44,026
+Investigators identified three
+opportunities to catch the setting.
+
+63
+00:03:44,071 --> 00:03:47,969
+The first came as the pilots prepared
+the flight deck for departure.
+
+64
+00:03:48,171 --> 00:03:50,023
+Above the first officer’s seat,
+
+65
+00:03:50,068 --> 00:03:53,528
+a light indicated that
+manual control was selected.
+
+66
+00:03:53,573 --> 00:03:56,185
+What color would you expect that light to be?
+
+67
+00:03:56,501 --> 00:04:00,009
+Green. The investigators drew
+attention to that choice.
+
+68
+00:04:00,054 --> 00:04:03,677
+Green can tell you a system is
+doing exactly what you asked.
+
+69
+00:04:03,722 --> 00:04:07,415
+It may do very little to suggest
+you asked for the wrong thing.
+
+70
+00:04:07,575 --> 00:04:10,608
+A second opportunity came before engine start.
+
+71
+00:04:10,653 --> 00:04:15,687
+The checklist called for a cross-check of the
+air conditioning and pressurization settings.
+
+72
+00:04:15,889 --> 00:04:18,236
+At nine oh seven the plane took off.
+
+73
+00:04:18,281 --> 00:04:20,457
+That brought a third opportunity.
+
+74
+00:04:20,502 --> 00:04:25,676
+The very first item on the after-takeoff
+checklist was another check of pressurization.
+
+75
+00:04:25,879 --> 00:04:28,707
+How did those checks
+actually sound that morning?
+
+76
+00:04:28,752 --> 00:04:33,822
+The cockpit recorder stored only the last
+thirty minutes on a continuous loop.
+
+77
+00:04:33,867 --> 00:04:37,836
+By the time it was recovered,
+those early conversations were gone.
+
+78
+00:04:39,271 --> 00:04:44,513
+About five minutes after takeoff,
+the aircraft was passing twelve thousand feet.
+
+79
+00:04:44,558 --> 00:04:48,557
+Inside, the cabin altitude had
+already reached ten thousand.
+
+80
+00:04:48,759 --> 00:04:51,345
+That triggered a warning horn in the cockpit.
+
+81
+00:04:51,390 --> 00:04:56,005
+To understand what happened next,
+listen to this illustration of the sound.
+
+82
+00:04:57,760 --> 00:05:02,875
+On the runway, as the pilots advanced the
+throttles, a horn like that could mean the
+
+83
+00:05:02,920 --> 00:05:05,991
+airplane wasn’t properly
+configured for takeoff.
+
+84
+00:05:07,701 --> 00:05:09,864
+But this airplane was airborne.
+
+85
+00:05:09,909 --> 00:05:14,428
+In flight, that same sound meant
+cabin altitude was too high.
+
+86
+00:05:14,473 --> 00:05:18,084
+The people on board were at
+risk of oxygen deprivation.
+
+87
+00:05:18,286 --> 00:05:21,788
+The captain contacted his
+airline’s operations staff.
+
+88
+00:05:21,833 --> 00:05:25,677
+The warning he reported was a
+takeoff configuration warning.
+
+89
+00:05:25,722 --> 00:05:28,846
+Then he brought up another problem,
+with equipment cooling.
+
+90
+00:05:29,048 --> 00:05:33,079
+Air circulates through the flight
+deck electronics to carry heat away.
+
+91
+00:05:33,124 --> 00:05:35,910
+If the air becomes thin enough, a low-flow
+
+92
+00:05:35,955 --> 00:05:38,678
+warning can appear even
+with a fan still running.
+
+93
+00:05:38,879 --> 00:05:44,244
+So a single pressure problem could leave
+clues in two apparently unrelated systems.
+
+94
+00:05:44,289 --> 00:05:46,977
+Now the captain was asking the ground engineer
+
+95
+00:05:47,022 --> 00:05:49,817
+where to find the cooling
+fan circuit breakers.
+
+96
+00:05:50,019 --> 00:05:52,692
+The engineer recalled asking the captain to
+
+97
+00:05:52,737 --> 00:05:56,740
+confirm whether the pressurization
+panel was set to automatic.
+
+98
+00:05:56,785 --> 00:06:00,652
+The captain came back with another
+question about the circuit breakers.
+
+99
+00:06:01,946 --> 00:06:03,521
+The climb continued.
+
+100
+00:06:03,566 --> 00:06:07,280
+When the cabin altitude reached
+about 14,000 feet,
+
+101
+00:06:07,325 --> 00:06:09,767
+panels above the passengers opened.
+
+102
+00:06:09,812 --> 00:06:12,005
+Down came the oxygen masks.
+
+103
+00:06:12,206 --> 00:06:14,850
+If the people in those seats now had oxygen,
+
+104
+00:06:14,895 --> 00:06:19,765
+why would the cabin look so still when
+the fighter pilot finally drew alongside?
+
+105
+00:06:19,967 --> 00:06:22,178
+The answer lies above the seats.
+
+106
+00:06:22,223 --> 00:06:27,142
+Each group of masks on this jet was
+connected to a chemical oxygen generator.
+
+107
+00:06:27,187 --> 00:06:32,511
+Once activated, its chemical reaction could
+supply oxygen for about twelve minutes.
+
+108
+00:06:32,712 --> 00:06:35,714
+Those minutes serve a very specific purpose.
+
+109
+00:06:35,759 --> 00:06:37,690
+They give the pilots time to bring the
+
+110
+00:06:37,735 --> 00:06:42,331
+aircraft down to an altitude where
+people can breathe without extra oxygen.
+
+111
+00:06:42,589 --> 00:06:46,658
+On this flight the minutes were ticking
+away while the airplane was still going up.
+
+112
+00:06:46,703 --> 00:06:51,617
+At nine twenty-four it finally leveled off,
+at thirty-four thousand feet.
+
+113
+00:06:51,877 --> 00:06:54,459
+Investigators estimated that cabin pressure
+
+114
+00:06:54,504 --> 00:06:59,485
+at that moment may have been equivalent to
+an elevation of twenty-four thousand feet.
+
+115
+00:06:59,530 --> 00:07:03,056
+That figure is a reconstruction,
+not a direct reading.
+
+116
+00:07:03,216 --> 00:07:07,643
+Did the cabin crew try to get a message
+through to the pilots when the masks fell?
+
+117
+00:07:07,688 --> 00:07:10,116
+The available evidence can't tell us.
+
+118
+00:07:10,161 --> 00:07:14,021
+Nor can it tell us the condition
+of every passenger at that point.
+
+119
+00:07:15,321 --> 00:07:19,138
+Look at the aircraft from outside
+and it still appears intact.
+
+120
+00:07:19,183 --> 00:07:21,847
+There was no door tearing loose in midair,
+
+121
+00:07:21,892 --> 00:07:25,634
+no sudden rupture of the fuselage
+to announce what was happening.
+
+122
+00:07:25,835 --> 00:07:30,892
+As pressure falls, oxygen still makes up
+roughly the same fraction of the air.
+
+123
+00:07:30,937 --> 00:07:33,079
+But in a breath of the same volume,
+
+124
+00:07:33,124 --> 00:07:36,808
+there are fewer oxygen molecules
+available to your body.
+
+125
+00:07:37,125 --> 00:07:40,060
+Oxygen deprivation can affect judgment early.
+
+126
+00:07:40,105 --> 00:07:41,493
+Thinking slows.
+
+127
+00:07:41,538 --> 00:07:43,613
+Memory becomes unreliable.
+
+128
+00:07:43,658 --> 00:07:47,897
+Tasks that would normally be familiar
+can become surprisingly difficult.
+
+129
+00:07:48,155 --> 00:07:53,132
+One of the hardest things to recognize is
+a decline in your own ability to think.
+
+130
+00:07:53,177 --> 00:07:58,258
+And thinking clearly is exactly what you need
+to work out why the cabin is losing pressure.
+
+131
+00:07:58,460 --> 00:08:01,111
+At nine twenty, the flight data recorder
+
+132
+00:08:01,156 --> 00:08:05,943
+registered the last use of the pilots’
+radio transmit switch during the climb.
+
+133
+00:08:05,988 --> 00:08:08,696
+The aircraft was still gaining altitude.
+
+134
+00:08:08,898 --> 00:08:13,676
+The board concluded that both pilots
+were incapacitated by hypoxia.
+
+135
+00:08:13,721 --> 00:08:17,251
+The captain may have left his seat
+to look for the circuit breakers.
+
+136
+00:08:17,296 --> 00:08:20,586
+No surviving recording confirms why he got up.
+
+137
+00:08:20,789 --> 00:08:24,550
+By now the people on the ground
+could no longer reach the crew.
+
+138
+00:08:24,595 --> 00:08:26,892
+But a set of instructions entered earlier
+
+139
+00:08:26,937 --> 00:08:30,262
+was still being followed,
+with remarkable precision.
+
+140
+00:08:31,570 --> 00:08:35,116
+The flight management computer
+held a sequence of waypoints.
+
+141
+00:08:35,161 --> 00:08:37,852
+With the autopilot engaged, the jet could
+
+142
+00:08:37,897 --> 00:08:42,662
+continue along that sequence,
+turning from one programmed leg to the next.
+
+143
+00:08:42,864 --> 00:08:47,057
+Air traffic controllers made repeated
+calls to Flight 522.
+
+144
+00:08:47,102 --> 00:08:49,149
+The radar target kept moving.
+
+145
+00:08:49,194 --> 00:08:52,718
+Each change in the jet’s course
+was visible on the screen.
+
+146
+00:08:52,920 --> 00:08:55,589
+At ten twenty-nine, the jet crossed Athens
+
+147
+00:08:55,634 --> 00:08:58,982
+International Airport,
+the first stop on the journey.
+
+148
+00:08:59,027 --> 00:09:03,243
+As it passed over the field,
+it was still at thirty-four thousand feet.
+
+149
+00:09:03,501 --> 00:09:07,535
+Nine minutes later it entered a holding
+pattern near the island of Kea.
+
+150
+00:09:07,580 --> 00:09:10,028
+On this diagram, the racetrack shape
+
+151
+00:09:10,073 --> 00:09:13,362
+represents a path the jet
+would fly again and again.
+
+152
+00:09:13,565 --> 00:09:18,040
+Each circuit brought it back to almost
+the same place, at the same altitude.
+
+153
+00:09:18,085 --> 00:09:21,244
+One thing could never return
+to its previous value.
+
+154
+00:09:21,289 --> 00:09:23,417
+The fuel remaining in the tanks.
+
+155
+00:09:23,619 --> 00:09:26,496
+The Greek Air Force sent up two F-sixteens.
+
+156
+00:09:26,541 --> 00:09:29,818
+At eleven twenty-four,
+they intercepted the airliner.
+
+157
+00:09:29,863 --> 00:09:32,769
+We’re back at the encounter
+where this story began.
+
+158
+00:09:33,028 --> 00:09:35,843
+More than two hours had passed since takeoff.
+
+159
+00:09:35,888 --> 00:09:38,130
+For the fighter pilot looking across that
+
+160
+00:09:38,175 --> 00:09:41,961
+narrow stretch of sky,
+the question was now very simple.
+
+161
+00:09:42,006 --> 00:09:44,525
+Could anyone on board respond to him?
+
+162
+00:09:45,821 --> 00:09:51,100
+At eleven thirty-two, the fighter pilot
+reported that the captain’s seat was vacant.
+
+163
+00:09:51,145 --> 00:09:55,001
+That observation gives us a point of
+reference for what happened next.
+
+164
+00:09:55,261 --> 00:09:59,685
+Sixteen minutes later, the cockpit
+recorder picked up a series of chimes.
+
+165
+00:09:59,730 --> 00:10:03,724
+Then came a click, consistent with
+the flight deck door opening.
+
+166
+00:10:03,926 --> 00:10:06,332
+The airliner was on its tenth circuit.
+
+167
+00:10:06,377 --> 00:10:09,352
+The fighter pilot watched a man
+in a light blue shirt
+
+168
+00:10:09,397 --> 00:10:12,524
+enter the cockpit and settle
+into the seat on the left.
+
+169
+00:10:12,684 --> 00:10:13,949
+He put on a headset.
+
+170
+00:10:13,994 --> 00:10:17,289
+His hands appeared to reach
+toward the panel in front of him.
+
+171
+00:10:17,334 --> 00:10:20,054
+The fighter pilot tried
+to catch his attention.
+
+172
+00:10:20,099 --> 00:10:22,520
+At first, there was no response.
+
+173
+00:10:22,680 --> 00:10:24,456
+Who had come through that door?
+
+174
+00:10:24,501 --> 00:10:27,956
+Investigators brought together
+three pieces of evidence.
+
+175
+00:10:28,001 --> 00:10:28,989
+The uniform.
+
+176
+00:10:29,034 --> 00:10:31,456
+A voice recognized by colleagues.
+
+177
+00:10:31,501 --> 00:10:33,642
+And the crew roster for that morning.
+
+178
+00:10:33,844 --> 00:10:37,453
+The board concluded that the man
+was a member of the cabin crew.
+
+179
+00:10:37,498 --> 00:10:40,752
+He also held a British
+commercial pilot’s license.
+
+180
+00:10:40,912 --> 00:10:43,646
+He was now in the left seat
+of a Boeing airliner
+
+181
+00:10:43,691 --> 00:10:46,556
+that had been airborne
+for nearly three hours.
+
+182
+00:10:46,601 --> 00:10:50,125
+Shortly after he sat down,
+the left engine flamed out.
+
+183
+00:10:51,427 --> 00:10:54,081
+Eleven forty-nine and fifty seconds.
+
+184
+00:10:54,126 --> 00:10:57,052
+Fuel starvation had stopped the left engine.
+
+185
+00:10:57,097 --> 00:11:01,907
+The airplane banked left, broke out of the
+holding pattern, and began to descend.
+
+186
+00:11:02,108 --> 00:11:05,106
+From that moment the
+flight path became uneven.
+
+187
+00:11:05,151 --> 00:11:07,360
+Speed and altitude varied.
+
+188
+00:11:07,405 --> 00:11:11,953
+The board took those changes as evidence
+of an attempt to control the aircraft.
+
+189
+00:11:13,196 --> 00:11:18,903
+At eleven fifty-four and eighteen seconds,
+the cockpit recorder captured a distress call.
+
+190
+00:11:18,948 --> 00:11:21,089
+Along with the word Mayday, the recording
+
+191
+00:11:21,134 --> 00:11:24,000
+picked up the flight number
+and the name Athens.
+
+192
+00:11:24,202 --> 00:11:26,324
+There’s an important distinction here.
+
+193
+00:11:26,369 --> 00:11:29,860
+The cockpit microphone had
+recorded a voice in the room.
+
+194
+00:11:29,905 --> 00:11:33,414
+That distress call never went
+out over the aircraft’s radio.
+
+195
+00:11:33,616 --> 00:11:35,392
+At about seven thousand feet,
+
+196
+00:11:35,437 --> 00:11:38,010
+the man appeared to notice
+the fighter at last.
+
+197
+00:11:38,055 --> 00:11:39,546
+He made a gesture.
+
+198
+00:11:39,591 --> 00:11:43,861
+The fighter pilot signaled for him
+to follow, down toward the airport.
+
+199
+00:11:44,065 --> 00:11:46,147
+The airliner did not follow.
+
+200
+00:11:46,192 --> 00:11:51,943
+At eleven fifty-nine and forty-seven seconds,
+the right engine also ran out of fuel.
+
+201
+00:11:53,143 --> 00:11:55,903
+At twelve oh three, the aircraft struck hilly
+
+202
+00:11:55,948 --> 00:12:00,943
+terrain about thirty-three kilometers
+northwest of Athens International Airport.
+
+203
+00:12:00,988 --> 00:12:05,280
+All one hundred and twenty-one
+people on board lost their lives.
+
+204
+00:12:10,337 --> 00:12:15,366
+Investigators had to work backward from
+the empty seat the fighter pilot had seen.
+
+205
+00:12:15,411 --> 00:12:19,345
+What had happened aboard the jet before
+he ever came close enough to see it?
+
+206
+00:12:19,547 --> 00:12:23,105
+The cockpit recorder had preserved
+the final distress calls.
+
+207
+00:12:23,150 --> 00:12:26,194
+It hadn’t preserved the first
+warning of the morning.
+
+208
+00:12:26,239 --> 00:12:30,351
+Reconstructing those early minutes would
+take a different kind of evidence.
+
+209
+00:12:30,511 --> 00:12:34,932
+They compared maintenance records,
+statements from ground staff, flight data,
+
+210
+00:12:34,977 --> 00:12:37,976
+and information stored in
+the pressure controller.
+
+211
+00:12:38,021 --> 00:12:40,914
+One question was worth
+taking back into the air.
+
+212
+00:12:41,115 --> 00:12:45,772
+If the pressure controls were set as they
+had been that morning, and an aircraft climbed
+
+213
+00:12:45,817 --> 00:12:49,924
+along a similar route, how quickly
+would the pressure change inside?
+
+214
+00:12:50,183 --> 00:12:52,251
+During a reconstruction flight, by the time
+
+215
+00:12:52,296 --> 00:12:57,561
+the airplane reached ten thousand feet,
+the cabin was already at eight thousand.
+
+216
+00:12:57,606 --> 00:13:01,501
+On the climb, the two lines
+had risen almost in parallel.
+
+217
+00:13:01,702 --> 00:13:06,547
+The team documented the instruments,
+then restored automatic pressure control.
+
+218
+00:13:06,592 --> 00:13:09,133
+The outflow valve began to adjust,
+
+219
+00:13:09,178 --> 00:13:11,804
+allowing a pressure
+difference to build up again.
+
+220
+00:13:12,066 --> 00:13:15,022
+Look back along the flight
+now and the clues are there.
+
+221
+00:13:15,067 --> 00:13:16,022
+A switch.
+
+222
+00:13:16,067 --> 00:13:17,199
+A green light.
+
+223
+00:13:17,244 --> 00:13:18,611
+A warning horn.
+
+224
+00:13:18,656 --> 00:13:21,735
+Even a question asked by
+an engineer on the ground.
+
+225
+00:13:23,030 --> 00:13:27,905
+End the story at the switch and an important
+part of the investigation disappears.
+
+226
+00:13:27,950 --> 00:13:31,841
+How had that setting survived so
+many opportunities to catch it?
+
+227
+00:13:32,043 --> 00:13:36,674
+The maintenance procedure called for returning
+the aircraft to its usual condition.
+
+228
+00:13:36,719 --> 00:13:39,467
+It didn’t explicitly call out this selector.
+
+229
+00:13:39,512 --> 00:13:43,564
+The flight crew’s subsequent checks
+did not catch the setting either.
+
+230
+00:13:43,766 --> 00:13:46,285
+The Greek investigation also identified
+
+231
+00:13:46,330 --> 00:13:51,755
+problems in the airline’s organization and
+training, and in regulatory oversight.
+
+232
+00:13:51,800 --> 00:13:55,746
+Those conditions were in place long
+before that morning's departure.
+
+233
+00:13:56,003 --> 00:13:59,561
+Remember those two warnings
+that sounded exactly alike?
+
+234
+00:13:59,606 --> 00:14:02,207
+Imagine hearing that horn and seeing,
+
+235
+00:14:02,252 --> 00:14:07,065
+right in front of you, a label identifying
+which of the two conditions had triggered it.
+
+236
+00:14:07,323 --> 00:14:10,112
+After the accident, regulators required two
+
+237
+00:14:10,157 --> 00:14:14,250
+separate warning lights on affected
+versions of the 737.
+
+238
+00:14:14,295 --> 00:14:17,878
+One identifies a takeoff
+configuration problem.
+
+239
+00:14:17,923 --> 00:14:21,200
+The other identifies excessive cabin altitude.
+
+240
+00:14:21,403 --> 00:14:26,078
+That change gives pilots another clue in
+the few seconds when they need it most.
+
+241
+00:14:26,123 --> 00:14:27,885
+The moment the horn sounds,
+
+242
+00:14:27,930 --> 00:14:30,583
+the instrument panel can
+tell them where to look.
+
+243
+00:14:31,828 --> 00:14:34,483
+August fourteenth, two thousand five.
+
+244
+00:14:34,528 --> 00:14:37,243
+Helios Airways Flight 522.
+
+245
+00:14:37,288 --> 00:14:41,701
+In memory of the one hundred and
+twenty-one people who lost their lives.

@@ -1,0 +1,3 @@
+- Check title, thumbnail crop, subtitle language, usage rights and the platform's AI disclosure settings.
+- Check the selected upload, format and limits. Cover paths are relative to this language directory.
+- For a standard X account, use the opening teaser and reply with the full film link. Check account limits.

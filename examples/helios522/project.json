@@ -1,0 +1,1246 @@
+{
+  "id": "helios522",
+  "name": {
+    "zh": "太阳神航空 522 号航班",
+    "en": "Helios Airways Flight 522"
+  },
+  "seed": 522,
+  "art": {
+    "wide": "art/wide.png",
+    "portrait": "art/portrait.png"
+  },
+  "chapters": [
+    {
+      "title": {
+        "zh": "失联的第六圈",
+        "en": "The sixth circuit"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "二零零五年八月十四日，上午十一点二十四分。爱琴海上空，一架波音七三七，正在第六次绕过同一段航线。",
+            "en": "August fourteenth, two thousand five. Eleven twenty-four in the morning. High above the Aegean, a Boeing seven thirty-seven is on its sixth circuit of a holding pattern."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame01.jpg"
+          },
+          "mood": "mystery",
+          "sfx": "air"
+        },
+        {
+          "text": {
+            "zh": "两架希腊空军的战斗机赶了上来。其中一名飞行员靠近客机，想看清驾驶舱里的人。",
+            "en": "Two Greek Air Force fighters have caught up with the airliner. One pilot moves in close enough to see through the cockpit windows."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame14.jpg",
+            "cutaway": "art/frame02.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "他看得见副驾驶座位上，有人俯在操纵装置上。可旁边的机长座位，空着。",
+            "en": "In the right seat, someone is slumped over the controls. Beside him, the captain’s seat is empty."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame03.jpg"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "再往后看，客舱里垂着一排排氧气面罩。从舷窗能看到的几名乘客，戴着面罩，一动也不动。",
+            "en": "Farther back, oxygen masks hang from the ceiling. Through the small cabin windows he can make out a few passengers wearing masks. None of them move."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame25.jpg",
+            "cutaway": "art/frame26.jpg",
+            "switch": {
+              "zh": 0.46,
+              "en": 0.34
+            },
+            "brief": "先看见客舱乘客与垂下的面罩，听到舷窗时切到戴面罩的乘客。不可出现空客舱。"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "客机还在转弯，改平，又转弯。地面一直在呼叫，始终没有回答。",
+            "en": "The jet banks, levels out, then banks again. Controllers are still calling. No one answers."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "hold"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "直到第十圈，驾驶舱里出现了一个人。他穿着浅蓝色衬衫，深色背心，坐进了机长的座位。",
+            "en": "Then, on the tenth circuit, a man steps into the cockpit. He’s wearing a pale blue shirt and a dark vest. He sits down in the captain’s seat."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame17.jpg",
+            "cutaway": "art/frame18.jpg",
+            "switch": {
+              "zh": 0.78,
+              "en": 0.78
+            },
+            "brief": "等来人走到机长座旁，再切到已经落座的角度。"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "他是谁？在他走进这扇门之前，太阳神航空五二二号航班，究竟经历了什么？",
+            "en": "Who was he? And what had happened aboard Helios Airways Flight five twenty-two before he walked through that door?"
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "title"
+          },
+          "mood": "mystery",
+          "sfx": "swell"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "凌晨的检查",
+        "en": "The night shift"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "把时间拨回七个小时前。凌晨四点二十五分，这架飞机刚从伦敦飞抵塞浦路斯的拉纳卡机场。",
+            "en": "Seven hours earlier, at four twenty-five in the morning, the same aircraft had landed at Larnaca, in Cyprus, after a flight from London."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame05.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "air"
+        },
+        {
+          "text": {
+            "zh": "上一班的乘务员在记录本里写下了两个细节。右后方服务舱门的密封条结了冰。飞行中，还听见过很响的撞击声。",
+            "en": "The cabin crew had put two observations in the log. Ice had formed around the seal of the rear service door on the right. They’d also heard loud bangs in flight."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame06.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "到了维修人员手里，这条记录变成了一项任务，全面检查那扇舱门。",
+            "en": "By the time the entry reached the maintenance team, it had become a job to do. Give that door a thorough inspection."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame21.jpg",
+            "cutaway": "art/frame06.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "工程师检查舱门，试着开关，又在地面做了一次客舱气密性测试。要找漏气的地方，得先让机舱里的气压升起来。",
+            "en": "The engineers inspected the door, operated it, and ran a pressure test on the ground. To look for air leaking out, they first had to build up pressure inside."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame06.jpg",
+            "cutaway": "art/frame07.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "为此，工程师在驾驶舱里，把头顶面板上的一个选择旋钮，从自动转到了手动。",
+            "en": "That took one particular action in the cockpit. An engineer reached up to the overhead panel and turned a selector from automatic to manual."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame07.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "测试结束，客舱压力回到地面水平。工程师没有查出漏气，飞机获准执行下一趟航班。",
+            "en": "After the test, cabin pressure was brought back down to match the air outside. The team had found no leak, and the aircraft was released for service."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "manual"
+          },
+          "mood": "investigation",
+          "sfx": "click"
+        },
+        {
+          "text": {
+            "zh": "调查人员后来发现，那个旋钮还留在手动位置。这个细节的意义，要等到飞机离开地面，才会真正显现。",
+            "en": "Investigators would later find that the selector had been left in manual. The full significance of that setting would only become apparent in the air."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "switch"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "同一架飞机，两种高度",
+        "en": "Two altitudes"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "坐飞机时，看看舷窗。你和窗外的云，明明在同一个高度，为什么你还能像在地面一样，轻松地呼吸？",
+            "en": "Think about a window seat. You’re as high up as the cloud just outside the glass. So how can you sit there and breathe so comfortably?"
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame19.jpg"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "飞机上的空气一直在流动。发动机压缩过的空气，经过调节，送进客舱。与此同时，一部分空气从机身后部的排气活门流出。",
+            "en": "Air is constantly moving through the cabin. Compressed air from the engines is cooled and conditioned on its way in. Some air leaves through an outflow valve near the tail."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "air"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "想象一个开着水龙头的水池。水位有多高，取决于水进来多少，也取决于排水口放走多少。",
+            "en": "Picture a sink with the tap running. The water level depends on how fast the water comes in, and how much escapes down the drain."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "valve"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "增压系统也用到了这个道理。自动模式下，控制器不断调整活门的开度，控制留在机舱里的空气量。",
+            "en": "The pressure controller works on a similar principle. In automatic mode it keeps adjusting the opening of that valve, regulating how much air stays inside."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "auto"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "航空上有个说法，叫客舱高度。它描述的是，舱内的空气压力，相当于你站在海拔多高的地方。",
+            "en": "Pilots have a useful way of talking about pressure. They call it cabin altitude. At what elevation outdoors would you feel the same pressure you feel inside the airplane?"
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "alt"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "比如，飞机飞在三万四千英尺的高空。正常增压时，乘客感受到的气压，可能只相当于海拔八千英尺左右。",
+            "en": "The plane might be cruising at thirty-four thousand feet. Inside, you might be breathing air at a pressure equivalent to just eight thousand feet above sea level."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "norm"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "五二二号航班的排气活门，却停在了部分打开的位置。调查还发现，机身本身的漏气量也高于正常水平。",
+            "en": "On Flight five twenty-two, the outflow valve stayed partly open. The investigation also found that more air than usual was leaking through the airframe."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "leak"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "飞机一旦爬升，外面的空气越来越稀薄。舱内的压力也跟着下降。仪表上，两个高度的数字，都在往上走。",
+            "en": "As the aircraft climbed into thinner air, the pressure inside fell with it. On the instruments, both altitudes were climbing together."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "rise"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "三次机会",
+        "en": "Three opportunities"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "那天早上，一百一十五名乘客登上了飞机。再加上六名机组人员，机上共有一百二十一人。",
+            "en": "That morning, a hundred and fifteen passengers boarded the airplane. With six crew members, that put a hundred and twenty-one people on board."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame08.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "航班从拉纳卡出发，经停希腊雅典，然后再飞往捷克的布拉格。我们的时间线，全部采用当天的当地时间。",
+            "en": "They were due to fly from Larnaca to Athens, and then on to Prague. All the times we’ll follow are local to Cyprus and Greece that day."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "route"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "调查组在起飞前后的程序里，找到了三次原本可以发现问题的机会。第一次，就在飞行员为出发做准备的时候。",
+            "en": "Investigators identified three opportunities to catch the setting. The first came as the pilots prepared the flight deck for departure."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame09.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "副驾驶头顶上方，有一盏指示灯，告诉机组增压系统处于手动模式。你猜，这盏灯是什么颜色？",
+            "en": "Above the first officer’s seat, a light indicated that manual control was selected. What color would you expect that light to be?"
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "lamp"
+          },
+          "mood": "investigation",
+          "sfx": "click"
+        },
+        {
+          "text": {
+            "zh": "绿色。调查人员特别提到了这个细节。绿色能告诉你，某种模式正在工作，却未必能提醒你，现在选错了模式。",
+            "en": "Green. The investigators drew attention to that choice. Green can tell you a system is doing exactly what you asked. It may do very little to suggest you asked for the wrong thing."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "green"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "第二次机会，在启动发动机之前。检查单里专门有一项，要求机组核对空调和增压系统。",
+            "en": "A second opportunity came before engine start. The checklist called for a cross-check of the air conditioning and pressurization settings."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "check"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "上午九点零七分，客机起飞。第三次机会随之而来。起飞后检查单的第一项，就是再次检查增压系统。",
+            "en": "At nine oh seven the plane took off. That brought a third opportunity. The very first item on the after-takeoff checklist was another check of pressurization."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame10.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "这些检查当时是怎么做的？驾驶舱录音只能循环保留最后三十分钟。等到人们找到记录器，早晨的对话早已被覆盖。",
+            "en": "How did those checks actually sound that morning? The cockpit recorder stored only the last thirty minutes on a continuous loop. By the time it was recovered, those early conversations were gone."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "cvrlimit"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "同一个声音",
+        "en": "One horn, two meanings"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "起飞大约五分钟后，飞机爬升到一万二千英尺左右。这时，客舱高度已经触及一万英尺。",
+            "en": "About five minutes after takeoff, the aircraft was passing twelve thousand feet. Inside, the cabin altitude had already reached ten thousand."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "climb"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "就在这时，驾驶舱里的警报响了。要理解飞行员接下来的反应，先听一听这段模拟的声音。",
+            "en": "That triggered a warning horn in the cockpit. To understand what happened next, listen to this illustration of the sound."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "horn"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "如果飞机还在跑道上，飞行员加大推力，听到这样的警报，意味着起飞所需的某些设置可能有问题。",
+            "en": "On the runway, as the pilots advanced the throttles, a horn like that could mean the airplane wasn’t properly configured for takeoff."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "ground"
+          },
+          "mood": "silence",
+          "sfx": "alarm"
+        },
+        {
+          "text": {
+            "zh": "但这架飞机已经在空中。同样的声音，这时表示客舱高度过高，机舱里的人正面临缺氧的危险。",
+            "en": "But this airplane was airborne. In flight, that same sound meant cabin altitude was too high. The people on board were at risk of oxygen deprivation."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "sky"
+          },
+          "mood": "silence",
+          "sfx": "alarm"
+        },
+        {
+          "text": {
+            "zh": "机长联系了公司的运行人员。他报告的，却是起飞构型警报。随后，他又提到了设备冷却系统。",
+            "en": "The captain contacted his airline’s operations staff. The warning he reported was a takeoff configuration warning. Then he brought up another problem, with equipment cooling."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame11.jpg",
+            "cutaway": "art/frame12.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "驾驶舱里有许多电子设备，靠流动的空气散热。如果空气太稀薄，即使风扇在转，也可能触发冷却气流不足的提示。",
+            "en": "Air circulates through the flight deck electronics to carry heat away. If the air becomes thin enough, a low-flow warning can appear even with a fan still running."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "cool"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "于是，同一个气压问题，可能在两个看似无关的地方留下线索。而机长在向地面询问，冷却风扇的断路器在哪里。",
+            "en": "So a single pressure problem could leave clues in two apparently unrelated systems. Now the captain was asking the ground engineer where to find the cooling fan circuit breakers."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame12.jpg"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "据工程师回忆，他曾请机长确认，增压面板是否选在自动位置。机长接着问的，仍然是断路器。",
+            "en": "The engineer recalled asking the captain to confirm whether the pressurization panel was set to automatic. The captain came back with another question about the circuit breakers."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "switch"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "面罩能争取多久",
+        "en": "Borrowed time"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "飞机越飞越高。客舱高度达到大约一万四千英尺时，乘客头顶的面板打开了。氧气面罩垂了下来。",
+            "en": "The climb continued. When the cabin altitude reached about fourteen thousand feet, panels above the passengers opened. Down came the oxygen masks."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame01.jpg",
+            "cutaway": "art/frame16.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "看到这里，你也许会想，既然已经有了氧气，为什么后来战斗机飞行员看到的客舱，会那么安静？",
+            "en": "If the people in those seats now had oxygen, why would the cabin look so still when the fighter pilot finally drew alongside?"
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "oxygen"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "看看每排座位上方的装置。这架飞机上，每组面罩连着一个化学氧气发生器。一旦启动，里面的反应能持续供氧大约十二分钟。",
+            "en": "The answer lies above the seats. Each group of masks on this jet was connected to a chemical oxygen generator. Once activated, its chemical reaction could supply oxygen for about twelve minutes."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "chem"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "通常，这十二分钟能为飞行员争取时间，让他们把飞机降到乘客可以正常呼吸的高度。",
+            "en": "Those minutes serve a very specific purpose. They give the pilots time to bring the aircraft down to an altitude where people can breathe without extra oxygen."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "descent"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "但在这趟航班上，分钟在流逝，高度却还在增加。上午九点二十四分，客机终于改平，停在了三万四千英尺。",
+            "en": "On this flight the minutes were ticking away while the airplane was still going up. At nine twenty-four it finally leveled off, at thirty-four thousand feet."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "level"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "调查人员估算，那一刻，客舱里的压力可能相当于海拔两万四千英尺，约七千三百米。注意，这是事后估算的数值。",
+            "en": "Investigators estimated that cabin pressure at that moment may have been equivalent to an elevation of twenty-four thousand feet. That figure is a reconstruction, not a direct reading."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "est"
+          },
+          "mood": "explain",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "面罩垂下之后，乘务组尝试过联系驾驶舱吗？现有记录无法回答。调查组也不能确定，每一位乘客当时的状态。",
+            "en": "Did the cabin crew try to get a message through to the pilots when the masks fell? The available evidence can't tell us. Nor can it tell us the condition of every passenger at that point."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame16.jpg",
+            "cutaway": "art/frame25.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "explain",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "失去判断力",
+        "en": "Losing the ability to judge"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "如果此时把镜头移到窗外，你会发现，飞机看上去依然完好。没有舱门飞脱的瞬间，也没有机身破裂的巨响。",
+            "en": "Look at the aircraft from outside and it still appears intact. There was no door tearing loose in midair, no sudden rupture of the fuselage to announce what was happening."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame01.jpg"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "气压下降，空气里的氧气比例变化不大。可你每吸入同样体积的空气，里面能供身体利用的氧分子就少了。",
+            "en": "As pressure falls, oxygen still makes up roughly the same fraction of the air. But in a breath of the same volume, there are fewer oxygen molecules available to your body."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "partial"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "缺氧可能很早就影响判断力。反应变慢，记忆变得不可靠，连原本熟悉的任务，也会变得困难。",
+            "en": "Oxygen deprivation can affect judgment early. Thinking slows. Memory becomes unreliable. Tasks that would normally be familiar can become surprisingly difficult."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "focus"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "最棘手的是，人可能意识不到自己正在失去判断力。而要发现飞机的增压出了什么问题，恰恰需要这种判断力。",
+            "en": "One of the hardest things to recognize is a decline in your own ability to think. And thinking clearly is exactly what you need to work out why the cabin is losing pressure."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame11.jpg"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "上午九点二十分，飞行数据里，机组按下通话键的记录中断了。那时，飞机还在爬升。",
+            "en": "At nine twenty, the flight data recorder registered the last use of the pilots’ radio transmit switch during the climb. The aircraft was still gaining altitude."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "radio"
+          },
+          "mood": "tension",
+          "sfx": "radio"
+        },
+        {
+          "text": {
+            "zh": "调查组认为，两名飞行员都因缺氧失去了操纵能力。机长可能曾离开座位去找断路器。这一点，没有录音可以证实。",
+            "en": "The board concluded that both pilots were incapacitated by hypoxia. The captain may have left his seat to look for the circuit breakers. No surviving recording confirms why he got up."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame03.jpg"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "此时，地面失去了和机组的联系。可是，飞机还有一套系统，在继续执行之前输入的指令。",
+            "en": "By now the people on the ground could no longer reach the crew. But a set of instructions entered earlier was still being followed, with remarkable precision."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame15.jpg",
+            "cutaway": "art/frame19.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "tension",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "飞过目的地",
+        "en": "Over the airport"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "飞行管理计算机里，存着一系列航路点。自动驾驶接通后，飞机就能按照设定，沿着这些点继续飞行。",
+            "en": "The flight management computer held a sequence of waypoints. With the autopilot engaged, the jet could continue along that sequence, turning from one programmed leg to the next."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "path"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "空管人员一遍遍呼叫五二二号航班。雷达上的目标还在移动。每一次航向改变，都能在屏幕上看见。",
+            "en": "Air traffic controllers made repeated calls to Flight five twenty-two. The radar target kept moving. Each change in the jet’s course was visible on the screen."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame13.jpg",
+            "cutaway": "art/frame15.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "mystery",
+          "sfx": "radio"
+        },
+        {
+          "text": {
+            "zh": "上午十点二十九分，客机飞过雅典国际机场。这里本该是旅程的第一站。可飞机经过机场上空时，仍然在三万四千英尺。",
+            "en": "At ten twenty-nine, the jet crossed Athens International Airport, the first stop on the journey. As it passed over the field, it was still at thirty-four thousand feet."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "over"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "九分钟后，它进入基亚岛附近的等待航线。图上这条像跑道一样的闭合曲线，代表飞机一次又一次飞过的路径。",
+            "en": "Nine minutes later it entered a holding pattern near the island of Kea. On this diagram, the racetrack shape represents a path the jet would fly again and again."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "hold"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "每绕一圈，飞机又回到差不多相同的位置，相同的高度。只有一样东西，回不到上一圈的数值。那就是剩余的燃油。",
+            "en": "Each circuit brought it back to almost the same place, at the same altitude. One thing could never return to its previous value. The fuel remaining in the tanks."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "fuel"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "希腊空军派出了两架战斗机。上午十一点二十四分，两架战机截获客机。故事回到了我们开头看到的那一幕。",
+            "en": "The Greek Air Force sent up two F-sixteens. At eleven twenty-four, they intercepted the airliner. We’re back at the encounter where this story began."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame14.jpg",
+            "cutaway": "art/frame02.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "距离起飞，已经过去两个多小时。战斗机飞行员现在面对的问题是，飞机上还有谁，能够对他的信号作出回应？",
+            "en": "More than two hours had passed since takeoff. For the fighter pilot looking across that narrow stretch of sky, the question was now very simple. Could anyone on board respond to him?"
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame02.jpg"
+          },
+          "mood": "mystery",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "走进驾驶舱的人",
+        "en": "The man in the doorway"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "上午十一点三十二分，战斗机飞行员报告，机长座位空着。观察到的这张空椅子，后来成了调查中的一个重要参照。",
+            "en": "At eleven thirty-two, the fighter pilot reported that the captain’s seat was vacant. That observation gives us a point of reference for what happened next."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame03.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "十六分钟后，驾驶舱录音里出现了几声提示音。随后，是一声轻响，听起来像驾驶舱的门被打开了。",
+            "en": "Sixteen minutes later, the cockpit recorder picked up a series of chimes. Then came a click, consistent with the flight deck door opening."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "chime"
+          },
+          "mood": "investigation",
+          "sfx": "chime"
+        },
+        {
+          "text": {
+            "zh": "这时，飞机正在第十圈等待航线上。战斗机飞行员看见一个穿着浅蓝色衬衫的男子，走到左边的座位坐了下来。",
+            "en": "The airliner was on its tenth circuit. The fighter pilot watched a man in a light blue shirt enter the cockpit and settle into the seat on the left."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame17.jpg",
+            "cutaway": "art/frame18.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "他戴上耳机，双手似乎放到了面前的仪表板上。飞行员试图引起他的注意，起初没有得到回应。",
+            "en": "He put on a headset. His hands appeared to reach toward the panel in front of him. The fighter pilot tried to catch his attention. At first, there was no response."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame18.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "谁能走进这扇门？调查人员把三个线索放在了一起。制服，同事对声音的辨认，还有当天的机组名单。",
+            "en": "Who had come through that door? Investigators brought together three pieces of evidence. The uniform. A voice recognized by colleagues. And the crew roster for that morning."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "identity"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "他们确认，进来的是航班上的一名男乘务员。他还持有英国颁发的商业飞行员执照。",
+            "en": "The board concluded that the man was a member of the cabin crew. He also held a British commercial pilot’s license."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame17.jpg",
+            "cutaway": "art/frame17.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "但他面对的是一架在高空飞行了将近三个小时的波音客机。就在他坐下后不久，左侧发动机熄火了。",
+            "en": "He was now in the left seat of a Boeing airliner that had been airborne for nearly three hours. Shortly after he sat down, the left engine flamed out."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame18.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "一段没有发出去的呼救",
+        "en": "A call that never went out"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "十一点四十九分五十秒。左侧发动机因燃油供应中断而停止工作。飞机向左转，离开了等待航线，开始下降。",
+            "en": "Eleven forty-nine and fifty seconds. Fuel starvation had stopped the left engine. The airplane banked left, broke out of the holding pattern, and began to descend."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "engine1"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "从这一刻开始，航迹变得不规则，速度和高度也在变化。调查组认为，这些变化表明，有人在努力控制飞机。",
+            "en": "From that moment the flight path became uneven. Speed and altitude varied. The board took those changes as evidence of an attempt to control the aircraft."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame15.jpg",
+            "cutaway": "art/frame19.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "十一点五十四分十八秒，驾驶舱录音记下了求救的声音。几声呼救之后，还能听到航班号，和雅典这个地名。",
+            "en": "At eleven fifty-four and eighteen seconds, the cockpit recorder captured a distress call. Along with the word Mayday, the recording picked up the flight number and the name Athens."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "mayday"
+          },
+          "mood": "silence",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "这里有一个重要的区别。驾驶舱里的麦克风录下了这次呼救。可是，这次呼救没有通过甚高频无线电发出去。",
+            "en": "There’s an important distinction here. The cockpit microphone had recorded a voice in the room. That distress call never went out over the aircraft’s radio."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "radio2"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "当客机降到大约七千英尺时，乘务员似乎终于看到了战斗机。他做了一个手势。战斗机飞行员示意他跟着自己飞向机场。",
+            "en": "At about seven thousand feet, the man appeared to notice the fighter at last. He made a gesture. The fighter pilot signaled for him to follow, down toward the airport."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame02.jpg"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "客机没有跟上去。十一点五十九分四十七秒，右侧发动机也熄火了。",
+            "en": "The airliner did not follow. At eleven fifty-nine and forty-seven seconds, the right engine also ran out of fuel."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "engine2"
+          },
+          "mood": "tension",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "中午十二点零三分，飞机坠毁在雅典机场西北方向，约三十三公里外的山地。机上一百二十一人，全部遇难。",
+            "en": "At twelve oh three, the aircraft struck hilly terrain about thirty-three kilometers northwest of Athens International Airport. All one hundred and twenty-one people on board lost their lives."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame20.jpg"
+          },
+          "mood": "memorial",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "把证据放回时间线",
+        "en": "Reconstructing the flight"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "调查人员要回答的问题，和战斗机飞行员看到的那张空椅子有关。在他靠近之前，飞机上发生了什么？",
+            "en": "Investigators had to work backward from the empty seat the fighter pilot had seen. What had happened aboard the jet before he ever came close enough to see it?"
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame22.jpg",
+            "cutaway": "art/frame03.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "驾驶舱录音保留了最后的呼救，却没有保留起飞后的第一声警报。调查人员只能换一个办法，重建早晨发生的事。",
+            "en": "The cockpit recorder had preserved the final distress calls. It hadn’t preserved the first warning of the morning. Reconstructing those early minutes would take a different kind of evidence."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "cvrlimit"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "他们核对了维修记录、地面人员的证词、飞行数据，以及增压控制器里保存的信息。还有一个问题，值得专门飞一次来验证。",
+            "en": "They compared maintenance records, statements from ground staff, flight data, and information stored in the pressure controller. One question was worth taking back into the air."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame21.jpg",
+            "cutaway": "art/frame22.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "如果把增压面板调到当时的状态，沿着相似的航线爬升，机舱里的气压，到底会怎样变化？",
+            "en": "If the pressure controls were set as they had been that morning, and an aircraft climbed along a similar route, how quickly would the pressure change inside?"
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame10.jpg"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "在调查组安排的验证飞行中，飞机上升到一万英尺时，客舱高度已经到了八千英尺。两条线，在爬升阶段几乎齐头并进。",
+            "en": "During a reconstruction flight, by the time the airplane reached ten thousand feet, the cabin was already at eight thousand. On the climb, the two lines had risen almost in parallel."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "test"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "测试人员记录下仪表的读数，随后恢复自动增压。排气活门开始调节，机舱内外的压力差重新建立起来。",
+            "en": "The team documented the instruments, then restored automatic pressure control. The outflow valve began to adjust, allowing a pressure difference to build up again."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "auto"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "再回头看这趟航班，沿途其实一直有线索。一个旋钮，一盏绿灯，一声警报，还有地面工程师提出的那个问题。",
+            "en": "Look back along the flight now and the clues are there. A switch. A green light. A warning horn. Even a question asked by an engineer on the ground."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "chain"
+          },
+          "mood": "investigation",
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "警报之后",
+        "en": "After the warning"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "如果只把故事讲到那个旋钮，我们就会漏掉调查报告中很重要的一部分。为什么接下来这么多次机会，都没能让人发现它？",
+            "en": "End the story at the switch and an important part of the investigation disappears. How had that setting survived so many opportunities to catch it?"
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame07.jpg",
+            "cutaway": "art/frame21.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "resolve",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "维修程序要求把飞机恢复到通常的状态，却没有明确写出，要把这个旋钮转回自动。后续的机组检查，也没有纠正设置。",
+            "en": "The maintenance procedure called for returning the aircraft to its usual condition. It didn’t explicitly call out this selector. The flight crew’s subsequent checks did not catch the setting either."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "check"
+          },
+          "mood": "resolve",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "希腊调查组还指出了航空公司内部管理、培训和安全监督方面的问题。这些因素都在事故发生前，就已经存在。",
+            "en": "The Greek investigation also identified problems in the airline’s organization and training, and in regulatory oversight. Those conditions were in place long before that morning's departure."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "chain"
+          },
+          "mood": "resolve",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "还记得之前那两段听起来一样的警报吗？想象一下，如果声音响起的同时，面前还有一行字，说明究竟是哪一种危险。",
+            "en": "Remember those two warnings that sounded exactly alike? Imagine hearing that horn and seeing, right in front of you, a label identifying which of the two conditions had triggered it."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "horn"
+          },
+          "mood": "resolve",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "事故之后，相关型号的波音七三七被要求加装两盏独立的警告灯。一盏指示起飞构型异常，另一盏明确指示客舱高度过高。",
+            "en": "After the accident, regulators required two separate warning lights on affected versions of the seven thirty-seven. One identifies a takeoff configuration problem. The other identifies excessive cabin altitude."
+          },
+          "visual": {
+            "kind": "helios",
+            "code": "lights"
+          },
+          "mood": "resolve",
+          "sfx": "click"
+        },
+        {
+          "text": {
+            "zh": "从此，当那声警报响起来，飞行员多了一条线索。就在他们需要迅速判断的那几秒，仪表可以直接告诉他们，该看哪里。",
+            "en": "That change gives pilots another clue in the few seconds when they need it most. The moment the horn sounds, the instrument panel can tell them where to look."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame23.jpg",
+            "cutaway": "art/frame19.jpg",
+            "switch": {
+              "zh": 0.5,
+              "en": 0.5
+            }
+          },
+          "mood": "resolve",
+          "sfx": "none"
+        },
+        {
+          "text": {
+            "zh": "二零零五年八月十四日，太阳神航空五二二号航班。谨以此片，纪念在这次事故中遇难的一百二十一人。",
+            "en": "August fourteenth, two thousand five. Helios Airways Flight five twenty-two. In memory of the one hundred and twenty-one people who lost their lives."
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/frame24.jpg"
+          },
+          "mood": "memorial",
+          "sfx": "none"
+        }
+      ]
+    }
+  ]
+}

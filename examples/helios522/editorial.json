@@ -1,0 +1,72 @@
+{
+  "zh": {
+    "title": "太阳神航空 522 号航班｜第十圈，谁坐进了机长的座位？",
+    "alternates": [
+      "飞过雅典，为什么不降落？太阳神航空 522 号航班调查",
+      "同一声警报，两种含义｜复盘太阳神航空 522 号航班"
+    ],
+    "hook": "战斗机靠近时，机长的座位空着。到了第十圈，飞行员看见一个人走进驾驶舱，坐了下来。",
+    "description": "2005 年 8 月 14 日，太阳神航空 522 号航班飞过原定经停的雅典机场。飞机仍在 34,000 英尺高空，地面一次次呼叫，无人应答。\n\n要弄清发生了什么，得把时间拨回起飞前。我们从一项夜间气密性检查讲起，用动画对照飞机高度和客舱高度，再听一听，为什么同一个警报声会让人想到两种不同的危险。\n\n本片依据希腊事故调查报告和美国联邦航空局的案例分析制作。谨以此片纪念机上的 121 人。",
+    "cover": ["太阳神 522", "机长座位空着"],
+    "cover_alt": "从 F-16 驾驶舱望向阳光下的客机，左侧是飞行员的头盔，远处可见云层和海面。封面文字为「太阳神 522」「机长座位空着」。",
+    "tags": ["太阳神航空522", "航空安全", "空难调查", "Helios 522", "波音737", "客舱增压", "航空史", "动画科普"],
+    "disclosure": "本片使用 AI 合成旁白和生成式插画。画面、警报及环境音为模拟重现，未使用真实驾驶舱录音。",
+    "short_disclosure": "AI 配音与插画，警报声为模拟。",
+    "pinned_comment": "片中那两次警报听起来一样。你是从哪条线索判断出机组当时面对的危险的？",
+    "platforms": {
+      "x": {
+        "post": "太阳神航空 522 号航班飞过雅典机场时，高度仍有 34,000 英尺。战斗机靠近后发现机长座位空着。到了第十圈，一个人坐了下来。他是谁？",
+        "hashtags": ["航空安全"]
+      },
+      "douyin": {
+        "title": "第十圈，谁坐进了机长的座位？",
+        "caption": "太阳神航空 522 号航班到了雅典上空，为什么没有降落？顺着一声警报，回到起飞前的那次检查。",
+        "hashtags": ["太阳神航空522", "航空科普", "空难调查"]
+      },
+      "bilibili": {
+        "title": "【动画复盘】飞过机场却没有降落，太阳神航空 522 号航班经历了什么？",
+        "description": "飞机高度和客舱高度，为什么会是两个不同的数字？这次用一只水池、一条航迹和两次模拟警报，讲清太阳神航空 522 号航班的增压问题。随后回到拦截现场，看看调查人员如何确认走进驾驶舱的人是谁。\n\n谨以此片纪念机上的 121 人。"
+      }
+    }
+  },
+  "en": {
+    "title": "Helios Flight 522 — Who Took the Captain’s Seat?",
+    "alternates": [
+      "Why Helios Flight 522 Flew Over Athens at 34,000 Feet",
+      "One Horn, Two Warnings — The Story of Helios Airways Flight 522"
+    ],
+    "hook": "When the F-16s caught up with Helios Flight 522, the captain’s seat was empty. On the tenth circuit, a man walked in and sat down.",
+    "description": "On August 14, 2005, Helios Airways Flight 522 flew over its scheduled stop in Athens at 34,000 feet. Controllers kept calling. No one answered.\n\nThe investigation led back to an overnight pressure test in Cyprus. We trace the difference between aircraft altitude and cabin altitude, then listen to a reconstruction of the horn that could signal two different hazards.\n\nBased on the Greek accident report and the FAA case study. In memory of the 121 people on board.",
+    "cover": ["HELIOS 522", "AN EMPTY SEAT"],
+    "cover_alt": "From an F-16 cockpit, a pilot’s helmet at left frames a sunlit airliner above clouds and the sea. The headlines read “HELIOS 522” and “AN EMPTY SEAT”.",
+    "tags": ["Helios Flight 522", "Aviation Safety", "Air Accident Investigation", "Helios Airways", "Boeing 737", "Cabin Pressurization", "Hypoxia", "Aviation History"],
+    "disclosure": "This film uses AI narration and AI-generated illustrations. Scenes and sound effects are reconstructions. No actual cockpit recording is used.",
+    "short_disclosure": "AI narration and art. Simulated sounds.",
+    "pinned_comment": "The warning horn sounds the same on the runway and in the air. Which clue helped you work out what it meant on this flight?",
+    "platforms": {
+      "x": {
+        "post": "Helios Flight 522 crossed Athens at 34,000 feet. The F-16 pilots saw an empty captain’s seat. On the tenth circuit, a man walked in and sat down. Who was he?",
+        "hashtags": ["AviationSafety"]
+      },
+      "douyin": {
+        "title": "Who Took the Captain’s Seat?",
+        "caption": "Helios 522 flew over its scheduled stop without descending. A warning horn and a switch in the cockpit help explain why.",
+        "hashtags": ["Helios522", "Aviation", "FlightSafety"]
+      },
+      "bilibili": {
+        "title": "How Helios 522 Flew Over Athens Without Descending",
+        "description": "Two altitudes, one flight. Watch the cabin pressure change as Helios 522 climbs, then follow the evidence that helped investigators identify the man who entered the cockpit on the tenth circuit.\n\nIn memory of the 121 people on board."
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Hellenic AAIASB · Accident Report 11/2006",
+      "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/Helios737_AccidentReport.pdf"
+    },
+    {
+      "title": "FAA · Lessons Learned · Helios Airways Flight 522",
+      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/HCY522"
+    }
+  ]
+}
