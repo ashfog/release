@@ -1,0 +1,130 @@
+{
+  "id": "altitude",
+  "name": {
+    "zh": "同一架飞机，两种高度",
+    "en": "One plane, two altitudes"
+  },
+  "seed": 564,
+  "art": {
+    "wide": "art/window.jpg",
+    "portrait": "art/window.jpg"
+  },
+  "chapters": [
+    {
+      "title": {
+        "zh": "同一架飞机，两种高度",
+        "en": "One plane, two altitudes"
+      },
+      "shots": [
+        {
+          "text": {
+            "zh": "坐飞机时，看看舷窗。你和窗外的云，明明在同一个高度，为什么你还能像在地面一样，轻松地呼吸？",
+            "en": "Think about a window seat. You’re as high up as the cloud just outside the glass. So how can you sit there and breathe so comfortably?"
+          },
+          "visual": {
+            "kind": "image",
+            "file": "art/window.jpg",
+            "brief": "从客机舷窗看机翼与云，建立乘客视角。"
+          },
+          "mood": "explain",
+          "sfx": "air",
+          "speed": {
+            "zh": 1.06,
+            "en": 1.0
+          }
+        },
+        {
+          "text": {
+            "zh": "飞机上的空气一直在流动。发动机压缩过的空气，经过调节，送进客舱。与此同时，一部分空气从机身后部的排气活门流出。",
+            "en": "Air is constantly moving through the cabin. Compressed air from the engines is cooled and conditioned on its way in. Some air leaves through an outflow valve near the tail."
+          },
+          "visual": {
+            "kind": "steps",
+            "title": {
+              "zh": "客舱里的空气在流动",
+              "en": "Air flows through the cabin"
+            },
+            "items": {
+              "zh": [
+                "压缩和调节",
+                "送入客舱",
+                "从排气活门流出"
+              ],
+              "en": [
+                "Compress and condition",
+                "Supply the cabin",
+                "Exit through a valve"
+              ]
+            }
+          },
+          "mood": "explain",
+          "sfx": "none",
+          "speed": {
+            "zh": 1.06,
+            "en": 1.0
+          }
+        },
+        {
+          "text": {
+            "zh": "航空上有个说法，叫客舱高度。它描述的是，舱内的空气压力，相当于你站在海拔多高的地方。",
+            "en": "Pilots have a useful way of talking about pressure. They call it cabin altitude. At what elevation outdoors would you feel the same pressure you feel inside the airplane?"
+          },
+          "visual": {
+            "kind": "title",
+            "title": {
+              "zh": "客舱高度",
+              "en": "Cabin altitude"
+            },
+            "items": {
+              "zh": [
+                "相同气压对应的海拔"
+              ],
+              "en": [
+                "An elevation with the same pressure"
+              ]
+            }
+          },
+          "mood": "explain",
+          "sfx": "none",
+          "speed": {
+            "zh": 1.06,
+            "en": 1.0
+          }
+        },
+        {
+          "text": {
+            "zh": "比如，飞机飞在三万四千英尺的高空。正常增压时，乘客感受到的气压，可能只相当于海拔八千英尺左右。",
+            "en": "The plane might be cruising at thirty-four thousand feet. Inside, you might be breathing air at a pressure equivalent to just eight thousand feet above sea level."
+          },
+          "visual": {
+            "kind": "compare",
+            "title": {
+              "zh": "同一架飞机，两种高度",
+              "en": "One plane, two altitudes"
+            },
+            "items": {
+              "zh": [
+                "飞机高度 34,000 英尺",
+                "客舱高度约 8,000 英尺"
+              ],
+              "en": [
+                "Aircraft at 34,000 ft",
+                "Cabin at about 8,000 ft"
+              ]
+            }
+          },
+          "mood": "resolve",
+          "sfx": "none",
+          "speed": {
+            "zh": 1.06,
+            "en": 1.0
+          },
+          "caption": {
+            "zh": "比如，飞机飞在 34,000 英尺的高空。正常增压时，乘客感受到的气压，可能只相当于海拔 8,000 英尺左右。",
+            "en": "The plane might be cruising at 34,000 feet. Inside, you might be breathing air at a pressure equivalent to just 8,000 feet above sea level."
+          }
+        }
+      ]
+    }
+  ]
+}

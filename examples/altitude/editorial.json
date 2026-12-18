@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "title": "Hellenic AAIASB · Accident Report 11/2006",
+      "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/Helios737_AccidentReport.pdf"
+    },
+    {
+      "title": "FAA · Lessons Learned · Helios Airways Flight 522",
+      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/HCY522"
+    }
+  ],
+  "zh": {
+    "title": "为什么飞机有两种高度？",
+    "hook": "坐在舷窗旁，你和窗外的云一样高。为什么你能轻松呼吸？",
+    "description": "跟着空气在机舱里走一遍，再用两个数看懂客舱高度。数字为示例。",
+    "cover": [
+      "从舷窗看出去",
+      "两种高度"
+    ],
+    "tags": [
+      "客舱增压",
+      "航空科普"
+    ],
+    "disclosure": "AI 旁白与插画，动画为简化示意。"
+  },
+  "en": {
+    "title": "How can one plane have two altitudes?",
+    "hook": "Why is it easy to breathe when you’re as high as the clouds?",
+    "description": "Follow the cabin airflow, then compare aircraft altitude with cabin altitude in a worked example.",
+    "cover": [
+      "ONE PLANE",
+      "TWO ALTITUDES"
+    ],
+    "tags": [
+      "CabinAltitude",
+      "Aviation"
+    ],
+    "disclosure": "AI narration and illustration. Simplified diagrams."
+  }
+}

@@ -1,0 +1,100 @@
+"""Episode data stays in UTF-8 JSON. No templates execute user-supplied code."""
+from pathlib import Path
+import json
+import re
+from PIL import Image
+
+from .delivery import asset, load
+from .music import MOODS, SFX
+
+LANGUAGES = ("zh", "en")
+
+
+def dump(path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
+                    encoding="utf-8", newline="\n")
+
+
+def slug(value):
+    if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}", value):
+        raise ValueError("Use a short ASCII folder name with letters, numbers, - or _")
+    return value
+
+
+def new(folder, topic):
+    code = slug(folder.name)
+    folder.mkdir(parents=True, exist_ok=False)
+    (folder / "art").mkdir()
+    empty = {"zh": "", "en": ""}
+    chapter = {"title": empty, "shots": [
+        {"text": empty, "visual": {"kind": "image", "file": "art/01.jpg", "brief": "",
+         "cutaway": "art/02.jpg", "switch": {"zh": 0.5, "en": 0.5}}, "mood": "mystery", "sfx": "none"},
+        {"text": empty, "visual": {"kind": "compare", "title": empty,
+         "items": {"zh": ["", ""], "en": ["", ""]}}, "mood": "explain", "sfx": "none"},
+        {"text": empty, "visual": {"kind": "image", "file": "art/03.jpg", "brief": ""},
+         "mood": "resolve", "sfx": "none"},
+    ]}
+    dump(folder / "project.json", {"id": code, "name": {"zh": topic, "en": ""}, "seed": 522,
+        "art": {"wide": "art/wide.png", "portrait": "art/portrait.png"}, "chapters": [chapter]})
+    fields = {"title": "", "alternates": [], "hook": "", "description": "", "cover": ["", ""],
+              "tags": [], "disclosure": "", "pinned_comment": "", "platforms": {}}
+    dump(folder / "editorial.json", {"zh": fields, "en": fields, "sources": []})
+    (folder / "research.md").write_text(f"# {topic}\n\n"
+        "| Claim / 事实 | Source + locator / 原文位置 | Confidence / 把握 | Shot / 镜头 |\n"
+        "| --- | --- | --- | --- |\n", encoding="utf-8")
+    print(f"Created {folder}. Fill both scripts, verify sources and supply art. See AGENTS.md.")
+
+
+def bilingual(obj, label):
+    for lang in LANGUAGES:
+        value = obj.get(lang)
+        if not isinstance(value, str) or not value.strip() or "\n" in value or "\r" in value:
+            raise ValueError(f"{label}.{lang} needs a nonempty single line")
+
+
+def check(folder, preview=False):
+    doc = load(folder / "project.json")
+    slug(doc["id"])
+    bilingual(doc["name"], "name")
+    if not isinstance(doc.get("seed", 522), int) or doc.get("seed", 522) < 0:
+        raise ValueError("seed must be a nonnegative integer")
+    if not doc["chapters"]:
+        raise ValueError("Empty film")
+    if preview:
+        doc["chapters"] = doc["chapters"][:1]
+    for n, chapter in enumerate(doc["chapters"], 1):
+        bilingual(chapter["title"], f"chapter {n}")
+        if not chapter["shots"]:
+            raise ValueError(f"Empty chapter {n}")
+        for j, shot in enumerate(chapter["shots"], 1):
+            key = f"shot {n}.{j}"
+            bilingual(shot["text"], key)
+            for field in ("caption", "speed"):
+                settings = shot.get(field, {})
+                if not isinstance(settings, dict) or set(settings) - set(LANGUAGES):
+                    raise ValueError(f"{key}: {field} must use zh and/or en keys")
+            if "caption" in shot:
+                bilingual({**shot["text"], **shot["caption"]}, key + ".caption")
+            if any(type(value) not in (float, int) or not .9 <= value <= 1.15
+                   for value in shot.get("speed", {}).values()):
+                raise ValueError(f"{key}: speed must be between 0.90 and 1.15")
+            if shot["mood"] not in MOODS or shot.get("sfx", "none") not in SFX:
+                raise ValueError(f"{key}: unknown music mood or sound effect")
+            if not 0 <= shot.get("pause", .34) <= 10:
+                raise ValueError(f"{key}: pause must be between 0 and 10 seconds")
+            v = shot["visual"]
+            if v["kind"] == "image":
+                for field in (["file", "cutaway"] if "cutaway" in v else ["file"]):
+                    with Image.open(asset(folder, v[field])) as im:
+                        im.verify()
+                if "cutaway" in v and not all(0 < v["switch"][k] < 1 for k in LANGUAGES):
+                    raise ValueError(f"{key}: cut fractions must be between 0 and 1")
+            elif v["kind"] == "helios":
+                from .helios_diagrams import diagram
+                diagram(v["code"], "zh", 0, 0)
+            else:
+                from .graphics import validate_graphic
+                validate_graphic(v)
+    count = sum(len(c["shots"]) for c in doc["chapters"])
+    print(f'{doc["id"]}  {len(doc["chapters"])} chapters  {count} bilingual shots')
+    return doc
