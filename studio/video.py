@@ -6,10 +6,11 @@ from PIL import Image, ImageDraw, ImageOps
 from .delivery import asset, inspect
 from .fonts import fitted, font
 from .graphics import draw_graphic
+from .project import frame_name
 from .timeline import FPS
 
 SIZE = (1280, 720)
-ART_FPS = 12
+ART_FPS = FPS
 
 
 def plate(episode, row, lang, t):
@@ -20,6 +21,11 @@ def plate(episode, row, lang, t):
             return ImageOps.fit(ImageOps.exif_transpose(im).convert("RGB"), SIZE,
                                 Image.Resampling.LANCZOS)
     elapsed = t-row["start"]
+    if visual["kind"] == "sequence":
+        # Keep real motion at 24 fps. Short sequences hold their last pose.
+        number = min(visual["frames"]-1,max(0,int(elapsed*FPS + 1e-6)))
+        with Image.open(asset(episode,frame_name(visual,number))) as im:
+            return ImageOps.fit(im.convert("RGB"), SIZE, Image.Resampling.LANCZOS)
     u = max(0., min(1., elapsed/(row["end"]-row["start"])))
     if visual["kind"] == "helios":
         from .helios_diagrams import diagram
@@ -41,6 +47,14 @@ def overlay(im, row, lang, caption, show_heading):
         d.text((64,46),f'{row["chapter"]:02}',font=font(20,"n"),fill="#ffc478",anchor="lm")
         d.line((108,37,108,56),fill="#54666e")
         d.text((127,46),heading,font=ft,fill="#fffaf1",anchor="lm")
+    if row.get("label"):
+        label = row["label"]
+        ft = font(20,face)
+        if ft.getlength(label) > 390:
+            ft = fitted(label,390,20,face)
+        w = round(ft.getlength(label))
+        d.rectangle((1202-w,26,1236,68),fill=(4,20,32,215))
+        d.text((1219,46),label,font=ft,fill="#ffe4b1",anchor="rm")
     if caption:
         for y in range(540,720):
             d.line((0,y,1280,y),fill=(1,9,17,round(192*((y-540)/180)**.8)))

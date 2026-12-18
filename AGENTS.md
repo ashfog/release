@@ -4,6 +4,10 @@
 
 ## 先校准
 
+先读[系列制作标准的十二个模块与七个优化方向](docs/series.md)和[固定声音预设](docs/audio-preset.md)。新选题使用 `new` 创建的 `direction.md` 与 `sounds.json`。把编剧、动作设计、逐句准确性摆在最前面。开场五秒先呈现可见的异常，日期地点可放角标。每句先写八项分镜，按场景安排人物动作与六层空间。保留有意的静止。主题音符和节奏每期重写。真实录音与重现声音分开登记。
+
+分镜完成后运行 `python -m studio check projects/short-id --preview --direction`。新通用动态图以 24 fps 绘制，题材专属动作可交付 24 fps 的连续帧。参照[格式说明](docs/project.md)和 `review.html` 检查所有字幕段及实际导出帧。修订结果写回工作表。关闭片尾资料卡，保持两种语言的频道封面风格一致。
+
 1. 阅读 [制作手册](docs/production.md)、[项目字段](docs/project.md) 和 [发布手册](docs/publishing.md)。对照 [完整案例](examples/helios522/project.json) 第 1、3、12 章和 [四镜头样例](examples/altitude/project.json)。
 2. 运行 `python -m studio doctor` 和 `python -m studio replay --lang zh`。试听 00:25–00:55。第一个镜头先交代机长空座，约 00:34 要看见戴面罩的乘客。接下来用航迹解释盘旋，最后才让来人坐下。注意叙述、插画和示意图各自传递的信息。
 3. 音色沿用 [中文 Qwen3-TTS Uncle_Fu 与英语 Kokoro 72% Michael / 28% Fenrir](docs/voices.md)。按[音乐指南](docs/music.md)使用 VSCO 2 CE 采样，保留关键静默和人声避让。若设备不支持某个引擎，明确说明，保留正确的口播稿和逐句 WAV 接口。

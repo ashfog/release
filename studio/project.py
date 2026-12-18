@@ -5,9 +5,15 @@ import re
 from PIL import Image
 
 from .delivery import asset, load
-from .music import MOODS, SFX
+from .music import MOODS, SFX, validate_theme
+from .recordings import catalogue, validate
 
 LANGUAGES = ("zh", "en")
+DIRECTION = ("view", "people", "action", "props", "placement", "setting", "movement", "feeling")
+
+
+def frame_name(visual, number):
+    return f'{visual["folder"]}/{number:05d}.{visual.get("ext","jpg")}'
 
 
 def dump(path, data):
@@ -25,6 +31,11 @@ def new(folder, topic):
     code = slug(folder.name)
     folder.mkdir(parents=True, exist_ok=False)
     (folder / "art").mkdir()
+    (folder / "sounds").mkdir()
+    dump(folder / "sounds.json", {})
+    templates = Path(__file__).resolve().parents[1] / "templates"
+    (folder / "direction.md").write_text((templates / "direction.md").read_text(encoding="utf-8"),
+                                         encoding="utf-8")
     empty = {"zh": "", "en": ""}
     chapter = {"title": empty, "shots": [
         {"text": empty, "visual": {"kind": "image", "file": "art/01.jpg", "brief": "",
@@ -34,7 +45,10 @@ def new(folder, topic):
         {"text": empty, "visual": {"kind": "image", "file": "art/03.jpg", "brief": ""},
          "mood": "resolve", "sfx": "none"},
     ]}
+    for shot in chapter["shots"]:
+        shot["direction"] = dict.fromkeys(DIRECTION,"")
     dump(folder / "project.json", {"id": code, "name": {"zh": topic, "en": ""}, "seed": 522,
+        "theme": None,
         "art": {"wide": "art/wide.png", "portrait": "art/portrait.png"}, "chapters": [chapter]})
     fields = {"title": "", "alternates": [], "hook": "", "description": "", "cover": ["", ""],
               "tags": [], "disclosure": "", "pinned_comment": "", "platforms": {}}
@@ -52,9 +66,11 @@ def bilingual(obj, label):
             raise ValueError(f"{label}.{lang} needs a nonempty single line")
 
 
-def check(folder, preview=False):
+def check(folder, preview=False, direction=False):
     doc = load(folder / "project.json")
     slug(doc["id"])
+    validate_theme(doc.get("theme"))
+    records = catalogue(folder)
     bilingual(doc["name"], "name")
     if not isinstance(doc.get("seed", 522), int) or doc.get("seed", 522) < 0:
         raise ValueError("seed must be a nonnegative integer")
@@ -69,6 +85,16 @@ def check(folder, preview=False):
         for j, shot in enumerate(chapter["shots"], 1):
             key = f"shot {n}.{j}"
             bilingual(shot["text"], key)
+            if "label" in shot:
+                bilingual(shot["label"], key + ".label")
+            plan = shot.get("direction", {})
+            if not isinstance(plan, dict) or any(not isinstance(x,str) for x in plan.values()):
+                raise ValueError(f"{key}: direction needs text fields")
+            if direction:
+                missing = [k for k in DIRECTION if not plan.get(k, "").strip()]
+                if missing:
+                    raise ValueError(f"{key}: missing direction fields {missing}")
+            validate(shot.get("sounds", []), records)
             for field in ("caption", "speed"):
                 settings = shot.get(field, {})
                 if not isinstance(settings, dict) or set(settings) - set(LANGUAGES):
@@ -89,6 +115,13 @@ def check(folder, preview=False):
                         im.verify()
                 if "cutaway" in v and not all(0 < v["switch"][k] < 1 for k in LANGUAGES):
                     raise ValueError(f"{key}: cut fractions must be between 0 and 1")
+            elif v["kind"] == "sequence":
+                if type(v.get("frames")) != int or not 1 <= v["frames"] <= 24*600:
+                    raise ValueError(f"{key}: invalid frame count")
+                if v.get("ext","jpg") not in ("png","jpg"):
+                    raise ValueError(f"{key}: expected jpg or png sequence")
+                for i in range(v["frames"]):
+                    asset(folder,frame_name(v,i))
             elif v["kind"] == "helios":
                 from .helios_diagrams import diagram
                 diagram(v["code"], "zh", 0, 0)

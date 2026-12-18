@@ -73,3 +73,28 @@ python -m studio publish projects/next-film --lang en --video build/next-film/en
 ```
 
 对于外部剪辑软件导出的无章节视频，增加 `--chapters chapters.json`，格式为 `[{"start":0,"title":"开场"},{"start":45.2,"title":"回到现场"}]`，从 0 秒开始。导出前检查章名、语言和每一个时间点。已完成文案及底图时可直接用 `build`，完整构建在封装成功后自动调用 `publish`。再改文案时只运行 `publish` 即可。
+
+
+
+## 新一期的导演工作表、动画和声音
+
+`new` 同时建立 [direction.md](../templates/direction.md)、`sounds/` 和 `sounds.json`。参阅[七项导演改进](series.md)。这些字段兼容旧项目。
+
+1. 每条 `shot.direction` 包含八项字符串，分别为 `view`、`people`、`action`、`props`、`placement`、`setting`、`movement`、`feeling`。用 `python -m studio check projects/next-film --direction --preview` 检查填写情况。可选的 `shot.label` 以 `zh` 和 `en` 提供右上角的日期、地点或时间。`review` 保留每个角度并覆盖各段字幕。勾选框用于临时核对，复核结果记入工作表。
+2. 对于骨骼动画、刚体模型、机械或图解，可把画面导出为 `art/lift/00000.jpg`、`00001.jpg` 等 16:9 连续帧。设置 `visual` 为 `{"kind":"sequence","folder":"art/lift","frames":96,"ext":"jpg"}`。可用 jpg 或 png。每秒 24 张，镜头开始时从零编号，短序列定格尾帧，长序列截断。以 `timeline.json` 的 `start`、`voice_in`、`end` 为准设计动作，换语言后重新核对时长和落点。只读取图像，不自动执行外部代码。
+3. 顶层 `theme` 允许编辑主旋律和节奏，例如 `{"notes":[62,69,65,64],"beats":[0.3,1.25,4.1,6.6]}`。输入四个 48–84 的 MIDI 音高和八拍中四个递增的位置。主和弦演奏该动机，其余和弦就近调整音高。种子仍用于整体移调与演奏细节。留空时保留既有配乐算法。
+4. 每期的 `sounds.json` 是一个本地清单。按实际来源填 `field` 实地录音、`foley` 拟音、`synthesis` 合成或 `archive` 历史原声。每条都登记本期内的文件路径、来源、作者和授权，保留凭据。下列内容仅演示格式。
+
+```json
+{
+  "lever": {
+    "file": "sounds/lever.wav",
+    "kind": "foley",
+    "creator": "录制者姓名",
+    "source": "原始录音名称或实际来源网址",
+    "rights": "具体许可、使用范围和凭据位置"
+  }
+}
+```
+
+在对应 `shot` 内设置 `"sounds":[{"id":"lever","bus":"action","at":0.75,"gain_db":-15,"pan":0.2}]`。`at` 是距离该镜头起点的秒数，必须在本镜头内起音，可延续至章末。`gain_db` 调节原音增益，`pan` 从 −1 左到 1 右。支持单声道或立体声。带外部素材时分别生成 `ambience.wav` 环境、`action.wav` 动作、`transition.wav` 转场，三路连同原来的 `sfx` 进入 `effects.wav` 和总混。使用外部录音必须自行确认权利，程序只检查元数据与文件。跨语言落点不同可按各自剪辑调整事件。

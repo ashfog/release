@@ -2,6 +2,10 @@
 
 [English](README.en.md) · [给 AI 的制作指令](AGENTS.md) · [下载成片和分轨](https://github.com/ashfog/release/releases/tag/v1.0.0) · [发布包](examples/helios522/publish)
 
+**新选题入口**　[十二个制作模块和七项改进](docs/series.md) · [导演工作表](templates/direction.md) · [固定声音预设](docs/audio-preset.md)
+
+先设计开场五秒、人物动作和逐句证据。新项目可以填写八项分镜、指定每期旋律和节奏、导入逐帧动作、混合三组独立音效，并从导出视频为每条字幕抽帧。通用动画每秒实际绘制 24 帧。旧案例保留原时间线。
+
 **先听旁白，再决定观众应该看到什么。** 这个项目把一部中英文动画纪录片的口播稿、插画、动态讲解、配乐和出版资料放在同一套制作流程里。脚本可读，时间线可查，AI 和剪辑师可以接着做下一期。
 
 [![太阳神 522，机长座位空着](examples/helios522/publish/zh/covers/wide.jpg)](https://github.com/ashfog/release/releases/tag/v1.0.0)

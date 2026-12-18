@@ -41,7 +41,7 @@ def build(args, doc, lang):
         clips = directory / "clips"
         texts = [s["text"][lang] for c in doc["chapters"] for s in c["shots"]]
         synthesize(texts,lang,clips,args.models)
-    edit = arrange(doc,lang,directory,clips,bank)
+    edit = arrange(doc,lang,directory,clips,bank,episode=args.episode)
     movie = film(args.episode,lang,directory,*edit)
     if not (args.preview or args.draft or args.film_only):
         package(args.episode,lang,movie,target / "publish" / lang,directory / "subtitles.srt")
@@ -55,6 +55,7 @@ def main():
     init.add_argument("episode", type=Path)
     init.add_argument("--topic", required=True)
     validate = actions.add_parser("check", help="validate narration, storyboards, music and scene files")
+    validate.add_argument("--direction",action="store_true",help="also require the eight storyboard notes for every cue")
     produce = actions.add_parser("build", help="measure speech, score, edit, render and package")
     replay = actions.add_parser("replay", help="reproduce the locked Helios edit from a premix")
     publish = actions.add_parser("publish", help="create local publication files from a final master")
@@ -90,7 +91,7 @@ def main():
     elif args.action == "publish":
         package(args.episode,args.lang,args.video,args.out,args.subtitles,args.chapters)
     elif args.action == "check":
-        check(args.episode,args.preview)
+        check(args.episode,args.preview,args.direction)
     else:
         languages = LANGUAGES if args.lang == "both" else [args.lang]
         if args.action == "replay":

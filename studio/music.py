@@ -133,7 +133,20 @@ def _hall(rng):
         yield ir / np.linalg.norm(ir)
 
 
-def _phrase(mood, seconds, chord, turn, sample, rng, shift, hall):
+def validate_theme(theme):
+    if theme is None:
+        return
+    notes, beats = theme.get("notes"), theme.get("beats")
+    if not isinstance(notes, list) or len(notes) != 4 or any(
+            type(n) != int or not 48 <= n <= 84 for n in notes):
+        raise ValueError("theme.notes requires four MIDI notes from 48 to 84")
+    if not isinstance(beats, list) or len(beats) != 4 or any(
+            type(b) not in (float, int) or not 0 <= b < 8 for b in beats
+            ) or beats != sorted(set(beats)):
+        raise ValueError("theme.beats requires four increasing positions in [0,8)")
+
+
+def _phrase(mood, seconds, chord, turn, sample, rng, shift, hall, theme=None):
     """Play a single phrase with a release tail overlapping the next harmony."""
     frames = round(seconds * RATE)
     bar = np.zeros((frames + round(1.25*RATE), 2), "f4")
@@ -187,9 +200,16 @@ def _phrase(mood, seconds, chord, turn, sample, rng, shift, hall):
         melody = (69, 65, 64, 62)
     if light:
         melody = (high, top, key, top)
+    entries = (.35, 1.83, 3.33, 5.35)
+    if theme:
+        entries = theme["beats"]
+        # Preserve the episode's contour and adapt recurring pitches to this chord.
+        scale = {n + octave for n in (low, high, top, key) for octave in (-12,0,12,24,36)}
+        melody = theme["notes"] if chord == 0 else [
+            min(scale, key=lambda p: (abs(n-p),p)) for n in theme["notes"]]
     if turn % 2 == 0 or mood in {"resolve", "memorial", "explain"}:
         for j, pitch in enumerate(melody):
-            at = (.35, 1.83, 3.33, 5.35)[j] * beat + rng.uniform(-.015, .015)
+            at = entries[j] * beat + rng.uniform(-.015, .015)
             gain = (1, .73, .72, .83)[j] * (.58 if tense else .85)
             play(at, "harp" if light else "keys", pitch, gain, beat*6+.32,
                  .46+.11*np.sin(j*2.17), .013, .87)
@@ -285,12 +305,13 @@ def _mix(voice, music, fx):
     return result
 
 
-def render(voice, cues, bank=None, seed=522):
+def render(voice, cues, bank=None, seed=522, theme=None, extra_fx=None):
     """Return music, sound effects and master, each shape (samples, 2), float32.
 
     Voice is mono at 24 kHz. Gaps are silent. Adjacent equal moods share a
     continuous musical phrase. A silence cue mutes music but still permits FX.
     """
+    validate_theme(theme)
     voice = np.asarray(voice, dtype="f4")
     if voice.ndim != 1 or not voice.size or not np.isfinite(voice).all():
         raise ValueError("Expected a nonempty, finite mono 24 kHz waveform")
@@ -320,7 +341,7 @@ def render(voice, cues, bank=None, seed=522):
             chord = chords[turn % len(chords)]
             if mood == "resolve" and right == b:
                 chord = 10
-            audio = _phrase(mood, (right-left)/RATE, chord, turn, sample, rng, shift, hall)
+            audio = _phrase(mood, (right-left)/RATE, chord, turn, sample, rng, shift, hall, theme)
             # Carry a short room tail into a new mood, never into a silent gap.
             limit = b
             if j+1 < len(spans) and spans[j+1][0] == b:
@@ -336,6 +357,12 @@ def render(voice, cues, bank=None, seed=522):
         if j+1 == len(spans) or spans[j+1][0] != b:
             n = min(round(.82*RATE), b-a)
             music[b-n:b] *= np.linspace(1, 0, n, dtype="f4")[:, None]
+    if extra_fx is not None:
+        if extra_fx.shape != fx.shape or not np.isfinite(extra_fx).all():
+            raise ValueError("Extra stereo sound layer must match the narration")
+        fx += extra_fx
+        if np.max(np.abs(fx)) > 1:
+            raise ValueError("Sound effects clip. Lower gain_db on overlapping sounds")
     master = _mix(voice, music, fx)
     sample.cache_clear()
     return music, fx, master

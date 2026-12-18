@@ -8,6 +8,7 @@ import soundfile as sf
 from .dialogue import prepare
 from .music import RATE, render
 from .project import dump
+from .recordings import BUSES, catalogue, layers
 
 FPS = 24
 FRAME = RATE // FPS
@@ -167,13 +168,18 @@ def escape(value):
     return re.sub(r"([\\#;=])", r"\\\1", value)
 
 
-def arrange(doc, lang, directory, clips, bank):
+def arrange(doc, lang, directory, clips, bank, episode=None):
     shots, chapters, subs = [], [], []
+    records = catalogue(episode) if episode else {}
+    has_sounds = any(s.get("sounds") for c in doc["chapters"] for s in c["shots"])
     meta = [";FFMETADATA1", "title=" + escape(doc["name"][lang])]
     elapsed = 0
     with ExitStack() as stack:
         stems = [stack.enter_context(sf.SoundFile(directory / (name+".wav"), "w", RATE, ch, subtype="PCM_24"))
                  for name, ch in (("narration",1), ("music",2), ("effects",2), ("mix",2))]
+        writers = {name:stack.enter_context(sf.SoundFile(directory / (name+".wav"), "w", RATE, 2,
+                                                        subtype="PCM_24"))
+                   for name in BUSES if has_sounds}
         for ci, chapter in enumerate(doc["chapters"]):
             title = chapter["title"][lang]
             final = ci == len(doc["chapters"]) - 1
@@ -190,15 +196,20 @@ def arrange(doc, lang, directory, clips, bank):
                 begin = cursor / RATE
                 text_in = (elapsed + cursor) / RATE
                 text_out = (elapsed + cursor + len(x)) / RATE
-                subs.extend(captions(x, shot.get("caption", {}).get(lang, text), lang, text_in))
+                spoken = captions(x, shot.get("caption", {}).get(lang, text), lang, text_in)
+                subs.extend(spoken)
                 pause = round(shot.get("pause", .34)*RATE)
                 pieces.extend([x, np.zeros(pause, "f4")])
                 cursor += len(x)+pause
                 viz = shot["visual"]
                 cue = {"start": begin if j else 0., "end": cursor / RATE,
                        "mood": shot["mood"], "sfx": shot.get("sfx","none")}
+                if shot.get("sounds"):
+                    cue["sounds"] = shot["sounds"]
                 cues.append(cue)
                 row = {**cue, "chapter": ci+1, "heading": title, "visual": viz,
+                       "direction":shot.get("direction",{}), "label":shot.get("label",{}).get(lang),
+                       "captions": spoken,
                        "start": start+cue["start"], "end": start+cue["end"],
                        "voice_in": text_in, "voice_out": text_out, "text": text}
                 if "cutaway" in viz:
@@ -211,7 +222,17 @@ def arrange(doc, lang, directory, clips, bank):
             cues[-1]["end"] = len(voice) / RATE
             shots[-1]["end"] = elapsed / RATE
             print(f'{lang}  {ci+1:02}  {title}  {len(voice)/RATE:.2f}s', flush=True)
-            tracks = render(voice, cues, bank=bank, seed=doc.get("seed", 522)+ci)
+            extra = None
+            if has_sounds:
+                extra = np.zeros((len(voice),2), "f4")
+                for name, layer in layers(cues, records, len(voice), RATE):
+                    if np.max(np.abs(layer)) > 1:
+                        raise ValueError(f"{name} clips. Reduce gain_db")
+                    writers[name].write(layer)
+                    extra += layer
+                del layer
+            tracks = render(voice, cues, bank=bank, seed=doc.get("seed", 522)+ci,
+                            theme=doc.get("theme"),extra_fx=extra)
             for writer, data in zip(stems, (voice, *tracks)):
                 writer.write(data)
             del tracks, data
