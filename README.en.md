@@ -32,9 +32,18 @@ The [altitude exercise](examples/altitude/project.json) includes four spoken cli
 ```sh
 python -m studio build examples/altitude --voices examples/altitude/speech --draft
 python -m studio review build/altitude/draft/en
+python -m studio timing build/altitude/draft --decode
 ```
 
 Open `film.mp4` and `review.html` in `build/altitude/draft/en/`. Draft mode uses a synthetic score for timing. For the sampled arrangement run `python tools/fetch_instruments.py --out assets/orch`, then repeat the build without `--draft`. Each full build produces a local publishing kit after encoding unless `--film-only` is set.
+
+## Editing lessons from episode two
+
+The [Lake Peigneur edit notes](docs/editing.md) compare the two productions. The second Mandarin opening used 12 spoken cues in about 61 seconds. The mechanism and closing chapters gave individual cues more room. These figures describe this edit. Let the viewer see what has changed before cutting away. On “the flow stopped”, keep the pipe in the same place and show the empty space under its lip. Replay counted actions in real time. Introduce the diagram when the viewer has a question, then return to the people affected.
+
+Open `build/altitude/draft/timing.html` locally to compare the two edits by cue. Click a caption or sound to hear the lead-in. The optional `--decode` also decodes both masters in full. For a Mandarin preview run `python -m studio timing build/next-film/preview --lang zh`. This writes `timing-zh.html`. Use current Studio builds with matching chapter and cue order for paired playback.
+
+Measure the processed narration in each language. A cutaway can use `visual.switch_seconds` with `zh` and `en` offsets from the voice onset, or the existing `switch` fractions. A shot's `pause`, each sound's `at`, and a frame sequence's `folder` and `frames` can each be shared or supplied as a pair of language values. Sound offsets start at the picture cut. Check the resulting picture, action and sound together after a retake.
 
 ## Handoff to another editor or AI
 
@@ -55,6 +64,7 @@ python -m studio build projects/next-film --preview --lang zh
 python -m studio build projects/next-film --film-only
 python -m studio review build/next-film/zh
 python -m studio review build/next-film/en
+python -m studio timing build/next-film --decode
 ```
 
 After reviewing both masters, write [editorial.json](examples/helios522/editorial.json) and create separate unlettered wide and portrait compositions. Use a two-line cover headline and keep the focal point above the lower third. Run the command below for each language, changing `en` to `zh` throughout for Mandarin.

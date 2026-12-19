@@ -7,7 +7,7 @@ import soundfile as sf
 
 from .dialogue import prepare
 from .music import RATE, render
-from .project import dump
+from .project import dump, localize_shot
 from .recordings import BUSES, catalogue, layers
 
 FPS = 24
@@ -189,7 +189,8 @@ def arrange(doc, lang, directory, clips, bank, episode=None):
             cursor = round((.85 if ci == 0 else .36)*RATE)
             pieces = [np.zeros(cursor, "f4")]
             cues = []
-            for j, shot in enumerate(chapter["shots"]):
+            for j, source in enumerate(chapter["shots"]):
+                shot = localize_shot(source, lang)
                 index = len(shots)
                 x = narration(clips / f"{index:04d}.wav", lang, shot.get("speed", {}).get(lang, 1.0))
                 text = shot["text"][lang]
@@ -198,7 +199,7 @@ def arrange(doc, lang, directory, clips, bank, episode=None):
                 text_out = (elapsed + cursor + len(x)) / RATE
                 spoken = captions(x, shot.get("caption", {}).get(lang, text), lang, text_in)
                 subs.extend(spoken)
-                pause = round(shot.get("pause", .34)*RATE)
+                pause = round(shot["pause"]*RATE)
                 pieces.extend([x, np.zeros(pause, "f4")])
                 cursor += len(x)+pause
                 viz = shot["visual"]
@@ -212,8 +213,16 @@ def arrange(doc, lang, directory, clips, bank, episode=None):
                        "captions": spoken,
                        "start": start+cue["start"], "end": start+cue["end"],
                        "voice_in": text_in, "voice_out": text_out, "text": text}
+                if "key" in shot:
+                    row["key"] = shot["key"]
                 if "cutaway" in viz:
-                    row["switch_at"] = text_in + (text_out-text_in)*viz["switch"][lang]
+                    if "switch_seconds" in viz:
+                        offset = viz["switch_seconds"][lang]
+                        if not 0 < offset < len(x)/RATE:
+                            raise ValueError(f"{lang} shot {index:04}: switch_seconds outside processed voice")
+                        row["switch_at"] = text_in + offset
+                    else:
+                        row["switch_at"] = text_in + (text_out-text_in)*viz["switch"][lang]
                 shots.append(row)
             pad = (round(1.65*RATE) if final else round(.52*RATE))
             pad += -(cursor+pad) % FRAME

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>剪辑节奏 · Timing review</title>
+<style>
+:root{color-scheme:dark;--ink:#fcf6e8;--blue:#87d6cc;--gold:#ffca76;--line:#2d4954}
+*{box-sizing:border-box}
+body{background:#071924;color:var(--ink);font:16px/1.6 system-ui,sans-serif;margin:0}
+main{width:min(94%,1460px);margin:24px auto 40px}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{margin-bottom:18px}
+h1{font-size:clamp(23px,3vw,34px);margin:0}
+h2{font-size:16px;font-weight:600;margin:14px 0 6px}
+strong{font:600 14px/1.5 monospace;letter-spacing:.07em;color:var(--gold)}
+button,select{border:1px solid var(--line);border-radius:4px;background:#102d39;color:var(--blue);padding:7px 12px;cursor:pointer;font:inherit;font-size:14px}
+button:hover,button:focus-visible,select:focus-visible{border-color:var(--gold)}
+button[aria-pressed=true]{background:var(--gold);color:#071924}
+#languages,#controls,#points{display:flex;gap:6px;flex-wrap:wrap}
+.layout{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(312px,1fr);gap:24px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#030c11;margin-bottom:14px}
+aside{min-width:0}
+select{max-width:100%;width:100%;color:var(--ink);font-size:16px}
+#lines{overflow-y:auto;max-height:62vh;scrollbar-color:#355963 #0c212b}
+#lines button{display:block;text-align:left;width:100%;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 12px}
+#lines button[aria-current=true]{background:#183644;box-shadow:inset 3px 0 var(--gold)}
+#lines button:hover{background:#15303c}
+small{font:14px/1.5 monospace;color:var(--blue);display:block}
+#stats,#info{color:#b0c9cc;font-size:14px;margin:10px 0}
+#speech{font-size:19px;margin:13px 0 5px}
+#other{color:#b9d9d7;margin:0}
+#points{margin-top:14px}
+#points button{text-align:left;padding:5px 9px}
+#points .event{color:var(--gold)}
+.track{display:block;background:#35505c;height:6px;margin:8px 0 3px}
+.track span{display:block;background:var(--blue);height:100%}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;color:#a5bcc2;font-size:14px}
+@media(max-width:820px){.layout{display:block}aside{margin-top:20px}main{margin-top:12px}#lines{max-height:48vh}}
+</style>
+<main>
+<header><div><strong>RELEASE　/　TIMING REVIEW</strong><h1>剪辑节奏</h1></div><div id="languages"></div></header>
+<div class="layout">
+<section>
+<video controls playsinline id="movie" preload="metadata"></video>
+<div class="row"><strong id="position"></strong>
+<div id="controls"><button id="prev">上一段</button><button id="again">重播本段</button><button id="next">下一段</button></div></div>
+<p id="speech"></p><p id="other"></p>
+<div id="info"></div><div id="points"></div>
+</section>
+<aside><select aria-label="选择章节" id="chapter"></select><div id="stats"></div><div id="lines"></div></aside>
+</div>
+<footer>横条按本章最长段落等比显示。青色为旁白区间，灰色含开场、句后停顿及章尾。点击字幕、换镜或音效可提前半秒听看。切换语言从对应段落开头播放。<br>
+Bars show voice spans within each cue. Select a chapter or replay a line. Language changes return to the same cue. Timing values describe the edit and carry no score.</footer>
+</main>
+<script type="application/json" id="edits">__EDITS__</script>
+<script>
+const $=id=>document.getElementById(id)
+const data=JSON.parse($('edits').textContent)
+const languages=Object.keys(data), movie=$('movie'), list=$('lines'), chapter=$('chapter')
+let lang, index=0, pending=null, buttons=[]
+const fmt=t=>Math.floor(t/60).toString().padStart(2,'0')+':'+(Math.floor(t*100)%6000/100).toFixed(2).padStart(5,'0')
+const sec=t=>t.toFixed(2)+' s'
+function button(title,action,host){
+  const b=document.createElement('button')
+  b.textContent=title
+  b.onclick=action
+  host.append(b)
+  return b
+}
+function showChapter(k){
+  const {chapters,cues}=data[lang], c=chapters[k]
+  chapter.value=k
+  $('stats').textContent=c.count+' 段　'+sec(c.duration)+'　段长中位数 '+sec(c.median)
+  const rows=cues.slice(c.index,c.index+c.count)
+  const longest=Math.max(...rows.map(r=>r.end-r.start))
+  list.replaceChildren()
+  buttons=[]
+  rows.forEach((r,j)=>{
+    const n=c.index+j
+    const b=button('',()=>jump(n),list)
+    const time=document.createElement('small')
+    time.textContent=fmt(r.start)+'　'+sec(r.end-r.start)
+    const track=document.createElement('span'), voice=document.createElement('span')
+    track.className='track'
+    track.style.width=100*(r.end-r.start)/longest+'%'
+    voice.style.marginLeft=100*(r.voice-r.start)/(r.end-r.start)+'%'
+    voice.style.width=100*(r.stop-r.voice)/(r.end-r.start)+'%'
+    track.append(voice)
+    b.append(time,r.text,track)
+    buttons[n]=b
+  })
+}
+function select(i){
+  index=i
+  const {cues}=data[lang], r=cues[i], other=languages.find(k=>k!==lang)
+  if(!buttons[i])showChapter(r.chapter-1)
+  buttons.forEach((b,j)=>b.setAttribute('aria-current',String(j===i)))
+  const box=buttons[i].getBoundingClientRect(), parent=list.getBoundingClientRect()
+  if(box.top<parent.top||box.bottom>parent.bottom)list.scrollTop+=box.top-parent.top
+  $('position').textContent='#'+String(i).padStart(4,'0')+'　'+fmt(r.start)+' – '+fmt(r.end)
+  $('speech').textContent=r.text
+  $('other').textContent=other?data[other].cues[i].text:''
+  $('info').textContent='人声前 '+sec(r.voice-r.start)+'　旁白 '+sec(r.stop-r.voice)+'　人声后 '+sec(r.end-r.stop)
+  $('points').replaceChildren()
+  for(const [time,label,kind] of [...r.captions.map(([t,u,s])=>[t,s]),...r.marks.map(([t,s])=>[t,s,'event'])].sort((a,b)=>a[0]-b[0])){
+    const b=button(fmt(time)+'　'+label,()=>jump(i,Math.max(0,time-.5)),$('points'))
+    if(kind)b.className=kind
+  }
+}
+function seek(){
+  if(!pending||movie.readyState<1)return
+  const {at,play}=pending
+  pending=null
+  movie.currentTime=at
+  if(play)movie.play().catch(()=>{})
+}
+function jump(i,at,play=true){
+  const rows=data[lang].cues
+  const n=Math.max(0,Math.min(rows.length-1,i))
+  pending={at:at??rows[n].start,play}
+  select(n)
+  seek()
+}
+function change(k){
+  if(lang===k)return
+  const play=pending?.play??(!movie.paused&&!movie.ended)
+  movie.pause()
+  lang=k
+  const edit=data[k]
+  for(const b of $('languages').children)b.setAttribute('aria-pressed',String(b.dataset.lang===k))
+  chapter.replaceChildren()
+  edit.chapters.forEach((c,i)=>chapter.add(new Option(fmt(edit.cues[c.index].start)+'　'+c.name,i)))
+  buttons=[]
+  movie.src=k+'/film.mp4'
+  movie.load()
+  jump(index,undefined,play)
+}
+movie.onloadedmetadata=seek
+movie.ontimeupdate=()=>{
+  if(pending||!lang)return
+  const rows=data[lang].cues
+  let i=index
+  while(i>0&&rows[i].start>movie.currentTime+.0001)i--
+  while(i+1<rows.length&&rows[i+1].start<=movie.currentTime+.0001)i++
+  if(i!==index)select(i)
+}
+movie.onerror=()=>{$('info').textContent='无法读取 '+lang+'/film.mp4，请保留本地目录结构。'}
+chapter.onchange=()=>jump(data[lang].chapters[chapter.selectedIndex].index)
+$('prev').onclick=()=>jump(index-1)
+$('again').onclick=()=>jump(index)
+$('next').onclick=()=>jump(index+1)
+for(const k of languages)button(k==='zh'?'中文':'English',()=>change(k),$('languages')).dataset.lang=k
+change(languages[0])
+</script>
+</html>

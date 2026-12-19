@@ -16,6 +16,28 @@ def frame_name(visual, number):
     return f'{visual["folder"]}/{number:05d}.{visual.get("ext","jpg")}'
 
 
+def localize_shot(shot, lang):
+    """Resolve shared or per-language timing without mutating the other cut."""
+    def select(value, field):
+        if not isinstance(value, dict):
+            return value
+        if set(value) != set(LANGUAGES):
+            raise ValueError(f"{field} needs a shared value or both zh and en")
+        return value[lang]
+
+    take = dict(shot)
+    take["pause"] = select(shot.get("pause", .34), "pause")
+    visual = shot["visual"]
+    if visual.get("kind") == "sequence":
+        take["visual"] = dict(visual, folder=select(visual.get("folder"), "folder"),
+                             frames=select(visual.get("frames"), "frames"))
+    if "sounds" in shot:
+        if not isinstance(shot["sounds"], list) or not all(isinstance(e, dict) for e in shot["sounds"]):
+            raise ValueError("sounds must be a list of events")
+        take["sounds"] = [dict(e, at=select(e.get("at", 0), "sounds.at")) for e in shot["sounds"]]
+    return take
+
+
 def dump(path, data):
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
                     encoding="utf-8", newline="\n")
@@ -94,7 +116,11 @@ def check(folder, preview=False, direction=False):
                 missing = [k for k in DIRECTION if not plan.get(k, "").strip()]
                 if missing:
                     raise ValueError(f"{key}: missing direction fields {missing}")
-            validate(shot.get("sounds", []), records)
+            takes = [localize_shot(shot, lang) for lang in LANGUAGES]
+            for take in takes:
+                validate(take.get("sounds", []), records)
+                if type(take["pause"]) not in (int, float) or not 0 <= take["pause"] <= 10:
+                    raise ValueError(f"{key}: pause must be between 0 and 10 seconds")
             for field in ("caption", "speed"):
                 settings = shot.get(field, {})
                 if not isinstance(settings, dict) or set(settings) - set(LANGUAGES):
@@ -106,22 +132,35 @@ def check(folder, preview=False, direction=False):
                 raise ValueError(f"{key}: speed must be between 0.90 and 1.15")
             if shot["mood"] not in MOODS or shot.get("sfx", "none") not in SFX:
                 raise ValueError(f"{key}: unknown music mood or sound effect")
-            if not 0 <= shot.get("pause", .34) <= 10:
-                raise ValueError(f"{key}: pause must be between 0 and 10 seconds")
             v = shot["visual"]
             if v["kind"] == "image":
                 for field in (["file", "cutaway"] if "cutaway" in v else ["file"]):
                     with Image.open(asset(folder, v[field])) as im:
                         im.verify()
-                if "cutaway" in v and not all(0 < v["switch"][k] < 1 for k in LANGUAGES):
-                    raise ValueError(f"{key}: cut fractions must be between 0 and 1")
+                if "cutaway" in v:
+                    if ("switch" in v) == ("switch_seconds" in v):
+                        raise ValueError(f"{key}: choose either switch or switch_seconds")
+                    times = v.get("switch", v.get("switch_seconds"))
+                    if not isinstance(times, dict) or set(times) != set(LANGUAGES):
+                        raise ValueError(f"{key}: give cut times for zh and en")
+                    limit = 1 if "switch" in v else float("inf")
+                    if not all(type(t) in (int, float) and 0 < t < limit for t in times.values()):
+                        raise ValueError(f"{key}: use positive seconds or cut fractions between 0 and 1")
+                elif "switch_seconds" in v:
+                    raise ValueError(f"{key}: switch_seconds needs a cutaway")
             elif v["kind"] == "sequence":
-                if type(v.get("frames")) != int or not 1 <= v["frames"] <= 24*600:
-                    raise ValueError(f"{key}: invalid frame count")
                 if v.get("ext","jpg") not in ("png","jpg"):
                     raise ValueError(f"{key}: expected jpg or png sequence")
-                for i in range(v["frames"]):
-                    asset(folder,frame_name(v,i))
+                folders = {}
+                for take in takes:
+                    seq = take["visual"]
+                    if not isinstance(seq["folder"], str) or not seq["folder"].strip():
+                        raise ValueError(f"{key}: expected a sequence folder")
+                    if type(seq["frames"]) != int or not 1 <= seq["frames"] <= 24*600:
+                        raise ValueError(f"{key}: invalid frame count")
+                    for i in range(folders.get(seq["folder"], 0), seq["frames"]):
+                        asset(folder,frame_name(seq,i))
+                    folders[seq["folder"]] = seq["frames"]
             elif v["kind"] == "helios":
                 from .helios_diagrams import diagram
                 diagram(v["code"], "zh", 0, 0)

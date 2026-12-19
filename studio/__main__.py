@@ -61,6 +61,10 @@ def main():
     publish = actions.add_parser("publish", help="create local publication files from a final master")
     qc = actions.add_parser("review", help="extract frame pairs and the script for visual QA")
     qc.add_argument("directory",type=Path,help="language directory containing film.mp4 and timeline.json")
+    rhythm = actions.add_parser("timing", help="check the cut and compare pacing in an offline player")
+    rhythm.add_argument("directory", type=Path, help="build directory containing zh/ and/or en/")
+    rhythm.add_argument("--lang", choices=(*LANGUAGES, "both"), default="both")
+    rhythm.add_argument("--decode", action="store_true", help="also decode each movie in full")
     for sub in (validate, produce, publish):
         sub.add_argument("episode", type=Path)
     for sub in (validate,produce):
@@ -88,6 +92,9 @@ def main():
         from .review import review
         d = args.directory
         review(d / "film.mp4",d / "timeline.json",d / "review.html")
+    elif args.action == "timing":
+        from .timing import timing
+        timing(args.directory, args.lang, args.decode)
     elif args.action == "publish":
         package(args.episode,args.lang,args.video,args.out,args.subtitles,args.chapters)
     elif args.action == "check":
