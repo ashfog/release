@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [给 AI 的制作指令](AGENTS.md) · [下载成片和分轨](https://github.com/ashfog/release/releases/tag/v1.0.0) · [发布包](examples/helios522/publish)
 
-**新选题入口**　[第二期《消失的湖泊》剪辑复盘](docs/editing.md) · [十二个制作模块](docs/series.md) · [导演工作表](templates/direction.md) · [固定声音预设](docs/audio-preset.md)
+**新选题入口**　[三期镜头复盘](docs/motion.md) · [第二期剪辑复盘](docs/editing.md) · [十二个制作模块](docs/series.md) · [导演工作表](templates/direction.md) · [固定声音预设](docs/audio-preset.md)
 
 先设计开场五秒、人物动作和逐句证据。新项目可以填写八项分镜、指定每期旋律和节奏、导入逐帧动作、混合三组独立音效，并从导出视频为每条字幕抽帧。通用动画每秒实际绘制 24 帧。旧案例保留原时间线。
 
@@ -59,7 +59,7 @@ python -m studio timing build/altitude/draft --decode
 
 可以把下面这段直接交给能读写文件、执行命令和制作图像的 AI。替换方括号里的选题即可。
 
-> 阅读 AGENTS.md 和 docs/editing.md，按系列画风与声音预设制作《[题材]》。查证事实，先做中文开场样片。沿着人物的选择讲故事，观众需要解释时再切图。中英文按各自录音剪，逐句确认动作、数量、否定词和先后关系。让最后一个故事镜头和音乐自然收住。按最终成片制作 YouTube、X、抖音、哔哩哔哩和通用发布包。交付本地文件和核验结果，不登录社交平台。
+> 从 AGENTS.md 开始，按系列画风与声音预设制作《[题材]》。查证事实，先做中文开场样片。沿着人物的选择讲故事，观众需要解释时再切图。按 docs/motion.md 试演最容易看错的变化。中英文按各自录音剪，逐句确认动作、数量、否定词和先后关系。让最后一个故事镜头和音乐自然收住。按最终成片制作 YouTube、X、抖音、哔哩哔哩和通用发布包。交付本地文件和核验结果，不登录社交平台。
 
 ```sh
 python -m studio new projects/next-film --topic "下一个题材"

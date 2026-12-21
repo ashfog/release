@@ -45,6 +45,14 @@ Open `build/altitude/draft/timing.html` locally to compare the two edits by cue.
 
 Measure the processed narration in each language. A cutaway can use `visual.switch_seconds` with `zh` and `en` offsets from the voice onset, or the existing `switch` fractions. A shot's `pause`, each sound's `at`, and a frame sequence's `folder` and `frames` can each be shared or supplied as a pair of language values. Sound offsets start at the picture cut. Check the resulting picture, action and sound together after a retake.
 
+## What should move in a shot?
+
+The [three-film motion notes](docs/motion.md) start with a question. What should a viewer be able to point to with the sound off and the captions covered? Try the hardest moment first. Distant birds can give a dam scale. Spray should follow the impact and leave the crest visible. If the effect hides the evidence, dial it back.
+
+For a close-up, check the grip, the point of contact and the setting after the hand lets go. For a comparison, keep the same landmarks and orientation. In the Vajont model test, the first pile of gravel should still be visible when the second side moves. Clearly signal the reset before showing the near-simultaneous slide. Label compressed time and schematic values. Timing was one of several differences between the test and the event.
+
+Listen from the camera’s position, including changes in distance and obstruction. Watch both exports at phone size and normal speed, then step through contact and release. Record what you checked in the worksheet. Choose techniques to suit the story.
+
 ## Handoff to another editor or AI
 
 Start with the [series standards](docs/series.md), [director’s worksheet](templates/direction.md) and [audio preset](docs/audio-preset.md). Establish the anomaly in the first five seconds. Put date and place in the corner. Outline each cue’s viewpoint, visible people, action, props, placement, setting, motion and emotion. Check these with `check --direction` and inspect a frame for each caption in the exported video. Draw foreground, subjects, middle distance, background, effects and labels on independent layers where appropriate. New diagrams and frame sequences run at 24 actual updates per second. Compose a fresh motif and rhythm for every film. Keep ambience, action and transitions on separate stems. Document the creator, source, permission and origin of each recording. Always distinguish reenactments from historical audio.
